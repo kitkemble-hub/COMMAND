@@ -616,12 +616,16 @@ function editTrip(t){
 }
 function trip(t){
  page(t.name)
+ const n=field('Item')
+ go('Add item',()=>{if(n.value.trim()){t.list.push(n.value.trim());commit(()=>trip(t))}})
  t.list.forEach((s,i)=>line(content,s,button(t.checked.includes(i)?'✓ Done':'Check',()=>{t.checked=t.checked.includes(i)?t.checked.filter(n=>n!==i):[...t.checked,i];commit(()=>trip(t))})))
  go('Reset checklist',()=>{t.checked=[];commit(()=>trip(t))})
  content.append(button('Hold tasks until home',homePage,'wide'))
 }
 function homePage(){
  page('Returning home')
+ const n=field('Task')
+ go('Add task',()=>{if(n.value.trim()){newTask(n.value.trim());commit(homePage)}})
  const held=queue().filter(x=>x.home)
  if(held.length)go('I’m home · release '+held.length,()=>{held.forEach(x=>x.home=false);commit(homePage)})
  for(const x of [...held,...queue().filter(x=>!x.home)])line(content,x.task,button(x.home?'Release':'Hold until home',()=>{x.home=!x.home;commit(homePage)}))
