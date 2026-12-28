@@ -581,6 +581,8 @@ function notes(t){
 }
 function resumePage(){
  page('Where was I?')
+ const n=field('Task')
+ go('Add task',()=>{if(n.value.trim()){const t=newTask(n.value.trim());commit(()=>notes(t))}})
  if(current)go('Bookmark current task',()=>notes(current))
  for(const x of queue().filter(x=>x.note))line(content,x.task+'\n'+x.note,button('Edit',()=>notes(x)),button('Resume',()=>{if(unavailable(x))return alert('This task is waiting. Check the Order Book.');pause(current);x.run=Date.now();commit()}))
  if(!current&&!queue().some(x=>x.note))say('No paused tasks.')
