@@ -1,0 +1,1034 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>COMMAND | New World Capital</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#061120"><link rel="icon" href="192.png"><link rel="apple-touch-icon" href="192.png">
+<style>
+*{box-sizing:border-box}body{background:#061120;color:#f8f5ee;font:15px Arial,sans-serif;margin:0;--gold:#e9ca87;--line:#283951;color-scheme:dark}main{max-width:1090px;margin:auto;padding:0 5% 50px}header,.row,nav,article{display:flex;align-items:center;justify-content:space-between;gap:10px}header{height:78px;border-bottom:1px solid var(--line);font:18px Georgia,serif;color:var(--gold)}time,small,label{font:11px monospace;letter-spacing:1.5px;text-transform:uppercase;color:#aec0d5}time{color:#8adbc4}h1{font:clamp(24px,5vw,40px) Georgia,serif;letter-spacing:.12em;margin:30px 0}button,input,select{font:inherit;border:1px solid #41536c;background:#10223a;color:inherit;border-radius:7px;padding:12px;min-height:46px;cursor:pointer}button:hover{border-color:var(--gold)}.gold{background:linear-gradient(115deg,#f8e4b4,#cfa658);color:#111e32;border:0;font-weight:bold}section,dialog{background:#0d1c31;border:1px solid var(--line);border-radius:14px;padding:24px;color:inherit}#hero{background:radial-gradient(ellipse at top right,#234069,transparent 75%),#0e2038;position:relative;overflow:hidden;border-color:#766949}#waves{position:absolute;right:0;bottom:0;width:60%;opacity:.38;pointer-events:none}#hero>*:not(svg){position:relative}h2{font:34px Georgia,serif;margin:22px 0 10px;overflow-wrap:anywhere}p{color:#bccee2;line-height:1.5;overflow-wrap:anywhere}nav{justify-content:start;margin-top:26px;flex-wrap:wrap}nav button{flex:1}b,#hero small{color:var(--gold)}aside{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-top:16px}article{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}article span{min-width:0}em{display:block;font:12px monospace;color:#a9bdd4;margin-top:6px}article button{font-size:13px}strong{font:36px Georgia;display:block;margin:24px 0 12px}progress{width:100%;accent-color:#d5ae60}dialog{width:min(420px,94%)}dialog::backdrop{background:#030b18dc}input,select{width:100%;margin:6px 0 16px;min-width:0}#msg{font-size:13px;color:#9cadc4}body.quiet aside,.quiet header,.quiet .top,.quiet #waves,.quiet #balance,.quiet #msg{display:none}.quiet main{margin:15vh auto}button:disabled{opacity:.45}
+@media(max-width:680px){aside{grid-template-columns:100%}section{padding:18px}h2{font-size:27px}header{font-size:16px;height:60px}nav{display:grid;grid-template-columns:1fr 1fr}time{letter-spacing:0}button{font-size:14px}.top button{padding:10px}h1{letter-spacing:.06em}#waves{width:100%}}
+header{height:96px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:76px;border-radius:50%}@media(max-width:680px){header{height:82px}.brand{gap:7px}.brand img{width:58px}header time{white-space:nowrap}.brand span{max-width:88px}}#morning{margin-bottom:16px;border-color:#665637;background:linear-gradient(110deg,#112944,#0d1c31)}#morning h2{font-size:26px;margin:18px 0}#morning button{flex-shrink:0}#morning progress{margin:6px 0 12px}#morning textarea{width:100%;background:#071728;color:inherit;border:1px solid #41536c;padding:12px;font:16px/1.5 Arial;border-radius:7px;margin-bottom:12px}.quiet #morning{display:none}#morning[hidden]{display:none}#brain{width:100%;margin-bottom:15px;color:var(--gold);border-color:#796844}.quiet #brain{display:none}#thoughts{font:16px/1.5 Arial;width:100%;background:#071728;color:inherit;border:1px solid #61758d;padding:12px;border-radius:7px}#preview{white-space:pre-line;color:var(--gold);font-size:14px}#dump h2{margin:0}#dump nav{margin-top:14px}#weekly{margin-bottom:16px;border-color:#57637b;background:linear-gradient(115deg,#102640,#0d1c31)}.quiet #weekly{display:none}#weekly .row{flex-wrap:wrap}#weekly h2{font-size:26px;margin:18px 0}#weekly button{flex-shrink:0}#weekly progress{margin:6px 0 12px}#cloudOpen{margin-top:16px;width:100%;color:var(--gold)}.quiet #cloudOpen{display:none}#cloudPanel h2{font-size:24px;margin:0}#cloudPanel button{margin:5px 0}#cloudPanel div:not(.row) button{width:100%}#identity{overflow-wrap:anywhere}#cloudNote{color:var(--gold)}#cycles{margin-bottom:16px;border-color:#b19662;color:var(--gold);padding:0 16px}#cycles article:last-child{border:0}#cycles button{flex-shrink:0}.foldActions{display:grid;gap:6px;flex-shrink:0}#cycles span{min-width:0}#cycles article{flex-wrap:wrap}#cycles span{flex:1 1 115px}#cycles .foldActions button{font-size:14px}#cycles:not([hidden]){border-color:#d5ae60}#dock,.duo,.toolGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#dock{grid-template-columns:repeat(3,1fr);margin-bottom:14px}
+#desk{width:min(95vw,530px);max-height:90dvh;overflow:auto;padding:20px}#desk h2{font-size:27px;margin:12px 0 18px}#desk h3{font:20px Georgia;color:var(--gold)}#desk p,#desk article{white-space:pre-line;overflow-wrap:anywhere}
+#desk article{flex-wrap:wrap;gap:8px}#desk article span{flex:1 1 120px}#desk button{overflow-wrap:anywhere}#desk textarea{display:block;width:100%;padding:10px;background:#081728;color:white;font:16px/1.5 Arial;border:1px solid #41536c;border-radius:7px;margin:8px 0 16px}#desk .wide,#backDesk,#keepDump{width:100%;margin:6px 0}#desk .dose{font:26px Georgia;min-height:90px}#desk .toolGrid button{text-align:left;color:#efd397}#pinned article,#alerts article{padding:14px;border:1px solid #88734a;border-radius:10px;margin-bottom:12px;background:#142741;overflow-wrap:anywhere}#alerts span,#pinned span{flex:1;min-width:0}#entry input[type=checkbox]{width:20px;min-height:20px;vertical-align:middle;margin:8px}#entry details{margin:12px 0}summary{cursor:pointer;padding:10px 0;color:var(--gold)}#desk [hidden],#entry [hidden]{display:none}.quiet #dock,.quiet #pinned,.quiet #alerts,.quiet #assist{display:none}#assist{margin-top:10px}#assist button{padding:9px}#desk input{font-size:16px}#desk button:disabled{opacity:.5}
+</style>
+<main><header><div class=brand><img src="192.png" alt=""><span>New World Capital</span></div><time id=clock></time></header>
+<div class="row top"><h1>COMMAND</h1><button class=gold id=add>＋ Capture</button></div>
+<div id=dock><button id=toolsBtn>Tools</button><button id=medBtn>Med log</button><button id=undoBtn>Undo</button></div>
+<div id=pinned></div><div id=alerts aria-live=polite></div>
+<dialog id=desk aria-labelledby=deskTitle>
+<div class=row><small>NEW WORLD CAPITAL</small><button id=exitDesk>Close</button></div>
+<h2 id=deskTitle></h2><div id=content></div><button id=backDesk>All tools</button>
+</dialog>
+<button id=brain>＋ Brain Dump</button>
+<dialog id=dump aria-labelledby=dumpTitle><h2 id=dumpTitle>Brain Dump</h2>
+<p>One thought per line. Type or use your keyboard microphone.</p>
+<textarea id=thoughts autofocus rows=4 placeholder="Call the dentist tomorrow" aria-label="Thoughts"></textarea>
+<p id=preview aria-live=polite></p><small>Default minutes · Editable later</small>
+<button id=keepDump>Save to Inbox</button><nav><button class=gold id=sendDump>Add to book</button><button id=cancelDump>Cancel</button></nav></dialog>
+<section id=cycles hidden aria-live=polite></section>
+<section id="morning">
+<div class=row><small>Morning routine</small><b id="position"></b></div>
+<div id="routineView" hidden>
+<div class=row><h2 id="nextStep"></h2><button class=gold id="advance">Complete step</button></div>
+<progress id="morningBar"></progress>
+<small id="resetLabel"></small>
+</div></section>
+<section id=weekly hidden><div class=row><small>Weekly tasks</small><b id=weeklyCount></b></div></section>
+<section id=hero><svg id=waves viewBox="0 0 600 260" aria-hidden=true></svg>
+<div class=row><small id=statusLine></small><b id=timer></b></div>
+<h2 id=titleText></h2><p id=step></p>
+<nav><button class=gold id=start>Execute</button><button id=done>Complete</button><button id=balance>Rebalance</button><button id=halt>Halt</button></nav><div id=assist class=duo></div></section>
+<aside><section><div class=row><small>Order book</small><b id=count></b></div><div id=list></div></section>
+<section><small>Execution history</small><strong id=ratio></strong><progress id=bar></progress><p id=volume></p><div id=historyList></div></section></aside>
+<button id=cloudOpen>Cloud backup · Sign in</button>
+<dialog id=cloudPanel aria-labelledby=cloudTitle>
+<div class=row><h2 id=cloudTitle>Cloud backup</h2><button id=closeCloud>Close</button></div>
+<p id=cloudNote role=status>Connecting…</p>
+<div id=loginBox>
+<form id="mailForm">
+<label>Email<input type="email" id="mail" autocomplete="email" required></label>
+<button class="gold" type="submit">Email me a sign-in link</button>
+<p>Open the email link in this same browser on this device.</p>
+</form>
+
+</div>
+<div id=accountBox hidden>
+<b id=identity></b><p id=remoteInfo></p>
+<button id=pushCopy class=gold hidden>Enable automatic backup</button>
+<button id=restoreCopy hidden>Restore cloud copy</button>
+<button id=checkCopy>Check cloud</button>
+<button id=logout>Sign out</button>
+<p>Signing out leaves local tasks on this device.</p>
+</div>
+</dialog>
+<p id=msg role=status></p></main>
+<dialog id=modal><form id=entry><h2 id=heading>Capture</h2>
+<label>Task<input required maxlength=180 id=task autofocus></label>
+<label>First action (optional)<input id=action maxlength=180></label>
+<label>Minutes<input id=minutes type=number min=1 max=1440 required value=15></label>
+<label>Priority<select id=priority><option>Normal</option><option>High</option></select></label>
+<label>Wait for (optional)<select id=wait></select></label>
+<label id=availLabel hidden>Available from<input id=available type=date></label>
+<label>Due (optional)<input type=datetime-local id=due></label>
+<details id=more><summary>More options</summary>
+<label>Reminder<input id=reminder type=datetime-local></label>
+<label>Waiting on<input id=waitingOn></label>
+<label><input id=essential type=checkbox> Essential</label>
+<label><input id=homeHold type=checkbox> Hold until home</label>
+</details><nav><button class=gold>Save</button><button type=button id=cancel>Cancel</button><button type=button id=remove>Delete</button></nav></form></dialog>
+<script>
+const $=id=>document.getElementById(id),key='nwc-command-v1'
+let current;let items=[],edit,quiet=false,storage=true
+try{items=JSON.parse(localStorage.getItem(key)||'[]')}catch{storage=false}
+let nextId=items.reduce((n,t)=>Math.max(n,t.id||0),0)+1
+for(const t of items)if(!t.id)t.id=nextId++
+function parentTask(t){return items.find(p=>p.id===t?.wait)}
+function blocker(t){const p=parentTask(t);return p&&!p.done?p:null}
+function dependsOn(t,target){
+ if(!target)return false
+ for(let p=t;p;p=parentTask(p))if(p===target)return true
+ return false
+}
+const routineKey=key+'-morning'
+let routine=null
+try{routine=JSON.parse(localStorage.getItem(routineKey)||'null')}catch{storage=false}
+function dayKey(time,now=new Date()){
+ const [h,m]=time.split(':').map(Number)
+ const d=new Date(now.getFullYear(),now.getMonth(),now.getDate(),12)
+ if(now.getHours()*60+now.getMinutes()<60*h+m)d.setDate(d.getDate()-1)
+ return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')
+}
+function persistRoutine(){
+ try{localStorage.setItem(routineKey,JSON.stringify(routine))}catch{storage=false}
+}
+function refreshMorning(){
+ if(!routine)return false
+ const day=dayKey(routine.time)
+ if(day<=routine.day)return false
+ routine.day=day
+ routine.index=0
+ persistRoutine()
+ return true
+}
+function drawMorning(){
+
+ $('routineView').hidden=!routine
+ if(!routine)return
+ const {steps,index,time,day}=routine
+ $('position').textContent=index+' / '+steps.length
+ $('nextStep').textContent=steps[index]||'Morning complete'
+ $('advance').hidden=index===steps.length
+ $('morningBar').value=index/steps.length
+ $('resetLabel').textContent=day+' · Resets at '+time+' local'
+}
+if(!routine){
+ routine={steps:['Take meds','Log meds','Make bed','Admin','Groom','Dress','Makeup or moisturizer','Review tasks'],time:'02:00',day:dayKey('02:00'),index:0}
+ persistRoutine()
+}
+function matchStep(t){
+ if(!routine||t.done)return -1
+ return routine.steps.findIndex(s=>s.toLowerCase()===t.task.trim().toLowerCase())
+}
+function pendingMorning(t){return matchStep(t)>=routine?.index}
+$('advance').onclick=()=>{if(routine.steps[routine.index]==='Log meds'&&!morningRecorded()){medPage();return}advanceMorning()}
+function advanceMorning(){
+ if(refreshMorning()){render(null,true);return}
+ if(routine.index>=routine.steps.length)return
+ const task=items.find(t=>matchStep(t)===routine.index)
+ if(task){
+ if(blocker(task)){alert('Waiting for '+blocker(task).task);return}
+ pause(task);task.done=task.lastMorning=Date.now()
+ }
+ routine.index++
+ persistRoutine()
+ render()
+}
+const laundry=['Gather laundry','Do laundry','Move laundry','Fold laundry']
+const week={
+  0:['Sunday',['Gather towels','Replace towels','Wash towels','Move towels','Fold towels','Tidy personal areas']],
+  2:['Tuesday',[...laundry,'Gather trash','Put out bins']],
+  3:['Wednesday',['Put away bins']],
+  5:['Friday',laundry]
+}
+const weeklyKey=key+'-weekly'
+let weekly={}
+try{weekly=JSON.parse(localStorage.getItem(weeklyKey)||'{}')}catch{storage=false}
+function schedule(day){
+ const [name,steps]=week[new Date(day+'T12:00').getDay()]||['',[]]
+ return {name,steps}
+}
+function rollWeekly(){
+ const today=routine.day
+ if(weekly.through>=today)return
+ let cursor=new Date((weekly.through||weekly.day||today)+'T12:00')
+ if(weekly.through)cursor.setDate(cursor.getDate()+1)
+ for(;localDay(cursor)<=today;cursor.setDate(cursor.getDate()+1)){
+  const day=localDay(cursor),{steps}=schedule(day)
+  steps.forEach((task,i)=>{
+   if(day===weekly.day&&i<weekly.index)return
+   if(items.some(x=>x.origin===day&&x.slot===i))return
+   let x=items.find(x=>!x.done&&!x.origin&&(!x.available||x.available<=day)&&x.task.trim().toLowerCase()===task.toLowerCase())
+   if(!x){x={task,id:nextId++,min:plus().minutes,used:0};items.push(x)}
+   x.origin=day;x.slot=i
+  })
+ }
+ weekly.through=today
+}
+function weeklyLabel(x){
+ const name=schedule(x.origin).name
+ return (x.origin<routine.day&&!x.done?'Carried over from ':'')+name+' · '+x.origin
+}
+function drawWeekly(){
+ const open=items.filter(x=>x.origin&&!x.done)
+ const past=open.filter(x=>x.origin<routine.day).length
+ $('weekly').hidden=!open.length
+ $('weeklyCount').textContent=(open.length-past)+' today · '+past+' carried over'
+}
+const phases={'Do laundry':'wash','Move laundry':'move','Fold laundry':'fold','Wash towels':'wash','Move towels':'move','Fold towels':'fold'}
+const requireDry=false
+let nextBell=Infinity
+function phase(x){
+ if(!x.origin)return ''
+ const name=schedule(x.origin).steps[x.slot]
+ return phases[name]||''
+}
+function sibling(x,kind){return items.find(t=>t.origin===x.origin&&phase(t)===kind)}
+function clockTime(ms){return new Date(ms).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}
+function holdReason(x){
+ if(x.done)return ''
+ const kind=phase(x)
+ if(kind==='move'){
+  const wash=sibling(x,'wash')
+  if(!wash)return ''
+  if(!wash.done)return 'Waiting for · '+wash.task
+  const readyAt=wash.done+70*60000
+  if(Date.now()<readyAt)return 'Available at '+clockTime(readyAt)
+ }
+ if(requireDry&&kind==='fold'){
+  const move=sibling(x,'move')
+  if(move&&!move.done)return 'Waiting for · '+move.task
+  if(move&&!move.checked)return 'Waiting for dryer check'
+ }
+ return ''
+}
+function reminderTime(at){
+ return localDay(new Date(at))===localDay()?clockTime(at):new Date(at).toLocaleString()
+}
+function drawCycles(){
+ const box=$('cycles'),rows=[]
+ nextBell=Infinity
+ for(const move of items.filter(x=>phase(x)==='move')){
+  const wash=sibling(move,'wash'),fold=sibling(move,'fold')
+  if(!move.done&&!wash?.done)continue
+  if(move.done&&(fold?.done||move.checked&&!fold))continue
+  const folding=!!(move.done&&move.checked&&fold)
+  const due=folding?(fold.foldDue||move.checked):move.done?(move.recheck||move.done+60*60000):wash.done+70*60000
+  const ready=Date.now()>=due
+  if(!ready)nextBell=Math.min(nextBell,due)
+  rows.push({move,fold,folding,due,ready})
+ }
+ const state=JSON.stringify(rows.map(({move,fold,folding,due,ready})=>[move.id,move.task,move.done,fold?.task,folding,due,ready,routine.day,fold&&blocker(fold)?.id,fold&&future(fold)]))
+ if(box.rendered===state)return
+ box.rendered=state
+ box.replaceChildren()
+ box.hidden=!rows.length
+ for(const {move,fold,folding,due,ready} of rows.sort((a,b)=>a.due-b.due)){
+  const row=document.createElement('article'),label=document.createElement('span'),sub=document.createElement('em')
+  const title=folding?fold.task:move.done?'Check the dryer':move.task
+  label.textContent=ready?title:title+' at '+reminderTime(due)
+  sub.textContent=weeklyLabel(move)+' · '+(schedule(move.origin).steps[move.slot]==='Move towels'?'Towels':'Laundry')
+  label.append(sub);row.append(label)
+  if(move.done&&ready){
+   const controls=document.createElement('div')
+   controls.className='foldActions'
+   function button(text,fn){
+    const b=document.createElement('button')
+    b.textContent=text;b.onclick=fn;controls.append(b);return b
+   }
+   const primary=folding?button('Folded',()=>finishOne(fold)):button(fold?'Dry':'Checked',()=>{move.checked=Date.now();delete move.recheck;if(fold)fold.foldDue=move.checked;render()})
+   primary.className='gold'
+   if(folding)primary.disabled=!!blocker(fold)||future(fold)||pendingMorning(fold)
+   function later(minutes){
+    const at=Date.now()+minutes*60000
+    if(folding)fold.foldDue=at
+    else move.recheck=at
+    render()
+   }
+   button('Remind in 30 min',()=>later(30))
+   button('Delay 1 hour',()=>later(60))
+   row.append(controls)
+  }
+  box.append(row)
+ }
+}
+function finishOne(x){
+ if(x.done||x.home||x.waiting||future(x)||blocker(x)||holdReason(x)||pendingMorning(x))return
+ pause(x);x.done=Date.now();render()
+}
+window.addEventListener('storage',event=>{
+ if(event.key===key||event.key===weeklyKey||event.key===routineKey)location.reload()
+})
+function save(note=''){try{localStorage.setItem(key,JSON.stringify(items));localStorage.setItem(weeklyKey,JSON.stringify(weekly))}catch{storage=false}
+$('msg').textContent=storage?(note||'Saved on this device'):'Storage unavailable. Changes last only while this page stays open.'}
+for(let i=0;i<32;i++)$('waves').innerHTML+='<path stroke="#dcb975" fill="none" d="M0 260 Q150 '+(260-i*7)+' 310 '+(165+i*3)+' T650 '+(i*6-80)+'"/>'
+function category(s){
+ for(const [name,pattern] of [['Shopping',/^(buy|purchase|pick up|get groceries)\b/i],['Contact',/^(call|text|email|message|phone)\b/i],['Admin',/^(renew|pay|file|book|schedule|submit)\b/i],['Home',/^(wash|strip|fold|clean|vacuum|take out|make bed)\b/i]])
+ if(pattern.test(s))return name
+ return 'Task'
+}
+function localDay(d=new Date()){
+ return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')
+}
+function parseLine(line,now=new Date()){
+ const original=line.trim()
+ let task=original.replace(/[.!]+$/,'').replace(/^(?:please )?(?:remember to|remind me to|i need to)\s+/i,'').trim()
+ let available='',due='',after=''
+ const date=task.match(/\s+(?:(by|before|on)\s+)?(today|tomorrow|sunday|monday|tuesday|wednesday|thursday|friday|saturday)$/i)
+ if(date&&!/\b(?:next|this|until|every|after|from|due)$/i.test(task.slice(0,date.index))){
+ const day=date[2].toLowerCase(),mode=(date[1]||'').toLowerCase()
+ const wd='sunday monday tuesday wednesday thursday friday saturday'.split(' ').indexOf(day)
+ let offset=day==='today'?0:day==='tomorrow'?1:(wd-now.getDay()+7)%7
+ if(mode==='before'&&offset===0&&wd>=0)offset=7
+ const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+offset-(mode==='before'?1:0),12)
+ if(mode==='by'||mode==='before')due=localDay(d)+'T23:59'
+ else available=localDay(d)
+ task=task.slice(0,date.index).trim()
+ }
+ const link=task.match(/^(.+?)\s+after\s+((?:stripping|washing|folding|cleaning|making|finishing|buying|calling|logging|taking|doing|strip|wash|fold|clean|make|finish|buy|call|log|take|do)\s+.+)$/i)
+ if(link){
+ task=link[1]
+ const verbs={stripping:'Strip',washing:'Wash',folding:'Fold',cleaning:'Clean',making:'Make',finishing:'Finish',buying:'Buy',calling:'Call',logging:'Log',taking:'Take',doing:'Do'}
+ after=link[2].replace(/^\w+/,v=>verbs[v.toLowerCase()]||v)
+ }
+ return {task:task||original,available,due,after}
+}
+function plan(text,now=new Date()){
+ const rows=text.split(/\r?\n/).filter(s=>s.trim()).map(s=>parseLine(s,now))
+ const norm=s=>s.toLowerCase().replace(/\b(the|a|an)\s+/g,'').trim()
+ const extra=[]
+ for(const row of rows){
+ let name=row.after
+ if(!name){
+ const match=row.task.match(/^(.+?)\s+after\s+(.+)$/i)
+ if(match&&[...items,...rows].some(x=>!x.done&&norm(x.task)===norm(match[2]))){row.task=match[1];name=match[2]}
+ }
+ if(!name)continue
+ if(norm(name)===norm(row.task))throw Error('A task cannot wait for itself.')
+ let parent=[...items,...rows,...extra].find(x=>!x.done&&norm(x.task)===norm(name))
+ if(!parent){parent={task:name};extra.push(parent)}
+ row.parent=parent
+ }
+ for(const r of rows){
+ const seen=new Set()
+ for(let p=r;p;p=p.parent){
+ if(seen.has(p))throw Error('Two steps depend on each other. Please change their order.')
+ seen.add(p)
+ }
+ }
+ return [...extra,...rows]
+}
+function previewDump(){
+ try{
+ const rows=plan($('thoughts').value)
+ $('preview').textContent=rows.map(r=>[r.task,category(r.task),r.available&&'On '+r.available,r.due&&'Due '+r.due.replace('T',' '),r.parent&&'Wait for '+r.parent.task].filter(Boolean).join(' · ')).join('\n')
+ $('sendDump').disabled=!rows.length
+ return rows
+ }catch(e){$('preview').textContent=e.message;$('sendDump').disabled=true;return []}
+}
+$('brain').onclick=()=>{previewDump();$('dump').showModal();$('thoughts').focus()}
+$('thoughts').oninput=previewDump
+$('cancelDump').onclick=()=>$('dump').close()
+$('sendDump').onclick=()=>{
+ const rows=previewDump()
+ if(!rows.length)return
+ for(const r of rows)r.id=nextId++
+ for(const r of rows)items.push({id:r.id,task:r.task,used:0,min:plus().minutes,available:r.available||'',due:r.due||'',wait:r.parent?.id||null,quick:true})
+ $('dump').close();$('thoughts').value=''
+ render(rows.length+' added to Order book')
+}
+function future(x){return x.available&&x.available>localDay()}
+let lastDay=localDay()
+
+function rank(t){let left=t.due?Date.parse(t.due)-Date.now()-t.min*60000:Infinity
+return left<=0?0:left<=3600000?1:t.high?2:3}
+function queue(){return items.filter(t=>!t.done).sort((a,b)=>Number(!!b.run)-Number(!!a.run)||rank(a)-rank(b)||(Date.parse(a.due)||Infinity)-(Date.parse(b.due)||Infinity)||(a.origin&&b.origin?a.origin.localeCompare(b.origin)||a.slot-b.slot:a.origin?-1:b.origin?1:a.min-b.min))}
+function pause(t){if(t?.run){t.used+=Date.now()-t.run;t.run=0}}
+const desk=$('desk'),content=$('content')
+let alarmAt=Infinity
+function plus(){
+ return weekly.tools??={inbox:[],trips:[],repeat:[],appointments:[],meds:{next:'Morning',count:null,log:[]},minutes:15}
+}
+function el(tag,text,cls){
+ const n=document.createElement(tag)
+ if(text!=null)n.textContent=text
+ if(cls)n.className=cls
+ return n
+}
+function button(text,fn,cls){
+ const b=el('button',text,cls);b.type='button';b.onclick=fn;return b
+}
+function page(title,home=false){
+ if(!desk.open)desk.showModal()
+ $('deskTitle').textContent=title
+ content.replaceChildren()
+ $('backDesk').hidden=home
+ desk.scrollTop=0
+}
+function say(text){content.append(el('p',text))}
+function line(box,text,...buttons){
+ const r=el('article');r.append(el('span',text),...buttons);box.append(r);return r
+}
+function field(name,value='',type='text'){
+ const l=el('label',name),n=el(type==='area'?'textarea':'input')
+ if(type==='area')n.rows=4;else n.type=type
+ n.value=value??'';l.append(n);content.append(l);return n
+}
+function go(text,fn){const b=button(text,fn,'wide gold');content.append(b);return b}
+function commit(next){
+ render()
+ if(typeof next==='function')next()
+ else if(desk.open)desk.close()
+}
+const journalKey=key+'-history-v1'
+let journal=[],baseline,replaying=false,historyWarning='',automatic=false
+try{
+ const saved=JSON.parse(localStorage.getItem(journalKey)||'null')
+ if(Array.isArray(saved?.entries)){
+ journal=saved.entries.slice(-50)
+ nextId=Math.max(nextId,saved.nextId||1)
+ }
+}catch{historyWarning='Saved history could not be read.'}
+function persistHistory(){
+ try{localStorage.setItem(journalKey,JSON.stringify({entries:journal,nextId}));historyWarning=''}
+ catch{historyWarning='History is in memory only. Check browser storage.'}
+}
+const duplicate=x=>JSON.parse(JSON.stringify(x))
+function same(a,b){
+ if(a===b)return true
+ if(!a||!b||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false
+ const keys=Object.keys(a)
+ return keys.length===Object.keys(b).length&&keys.every(k=>Object.hasOwn(b,k)&&same(a[k],b[k]))
+}
+function group(rows){
+ const result={}
+ for(const r of rows){
+  if(!r.hid)r.hid=crypto.randomUUID()
+  result[r.hid]=r
+ }
+ return result
+}
+function readState(){
+ const p=plus(),{trips,repeat,appointments,meds,inbox,...settings}=p
+ const counts={}
+ for(const note of inbox){const k=':'+note;counts[k]=(counts[k]||0)+1}
+ return duplicate({
+  tasks:Object.fromEntries(items.map(t=>[t.id,t])),
+  trips:group(trips),repeat:group(repeat),appointments:group(appointments),doses:group(meds.log),
+  stock:{count:meds.count},inbox:counts,settings,
+  morning:{index:routine.index,time:routine.time}
+ })
+}
+function describeChange(changes){
+ const labels={trips:'checklist',repeat:'recurring task',appointments:'appointment',doses:'medication entry',stock:'pill count',inbox:'inbox',settings:'settings',morning:'morning routine',tasks:'task'}
+ const c=changes.find(c=>c.g==='doses')||changes[0],{g,id,field,from,to}=c
+ const obj=to||from
+ const name=field?c.name:obj?.task||obj?.name||obj?.period
+ let verb=!field?(from===undefined?'Added':to===undefined?'Removed':'Updated'):'Updated'
+ if(field==='done')verb=to?'Completed':'Reopened'
+ if(field==='run')verb=to?'Started':'Paused'
+ if(g==='morning'&&id==='index')verb=to>from?'Advanced':'Reopened'
+ if(field==='note')verb='Bookmarked'
+ if(field==='checked'&&g==='trips')verb=(typeof to==='boolean'?to:to.length>from.length)?'Checked':'Unchecked'
+ if(field==='foldDue'||field==='recheck')verb='Changed reminder for'
+ if(field==='waiting')verb=to?'Put on hold':'Released'
+ if(field==='home')verb=to?'Held until home':'Released'
+ if(g==='settings'&&id==='minutes')verb='Changed default minutes in'
+ if(g==='stock')verb='Updated'
+ if(g==='inbox')verb=(to||0)>(from||0)?'Added to':'Removed from'
+ if(g==='settings'&&id==='purpose')verb=to?'Pinned':'Cleared'
+ const detail=g==='inbox'?id.slice(1):g==='morning'&&id==='index'?routine.steps[Math.min(from,to)]:name
+ const extra=changes.filter(d=>d.g===g&&d.id!==id).map(d=>d.id)
+ return verb+' '+labels[g]+(detail?' · '+detail:'')+(extra.length?' + '+new Set(extra).size:'')
+}
+function changesBetween(a,b){
+ const diff=[]
+ for(const g of Object.keys(b)){
+  for(const id of new Set([...Object.keys(a[g]),...Object.keys(b[g])])){
+   const x=a[g][id],y=b[g][id]
+   if(same(x,y))continue
+   if(!x||!y||['inbox','settings','morning','stock'].includes(g)){
+    diff.push({g,id,from:x,to:y});continue
+   }
+   for(const field of new Set([...Object.keys(x),...Object.keys(y)])){
+    if(g==='trips'&&field==='checked'&&same(x.list,y.list)&&!same(x[field],y[field])){
+     for(const n of new Set([...x.checked,...y.checked]))if(x.checked.includes(n)!==y.checked.includes(n))
+      diff.push({g,id,field,n,label:y.list[n],name:y.name+' · '+y.list[n],from:x.checked.includes(n),to:y.checked.includes(n)})
+     continue
+    }
+    if(!same(x[field],y[field]))diff.push({g,id,field,from:x[field],to:y[field],name:y.task||y.name||y.period})
+   }
+  }
+ }
+ return diff
+}
+function checkpoint(){
+ const state=readState()
+ if(baseline&&!replaying&&!automatic){
+  const changes=changesBetween(baseline,state)
+  if(changes.length){
+   journal.push({at:Date.now(),day:routine.day,title:describeChange(changes),changes,undone:false})
+   journal=journal.slice(-50)
+  }
+ }
+ baseline=state
+ persistHistory()
+ $('undoBtn').textContent='Undo'
+ $('undoBtn').disabled=!journal.length
+}
+function applyChange(entry){
+ const undo=!entry.undone,s=readState()
+ const med=entry.changes.some(c=>['stock','doses'].includes(c.g))
+ const conflict='A later change overlaps this one. Undo that change first. Nothing was changed.'
+ const oldDay=entry.day!==routine.day
+ if(journal.slice(journal.indexOf(entry)+1).some(later=>!later.undone&&later.changes.some(d=>entry.changes.some(c=>
+    c.g===d.g&&c.id===d.id&&c.field===d.field&&c.n===d.n&&c.g!=='stock'&&c.g!=='inbox'&&!(c.g==='morning'&&later.day!==entry.day&&c.id==='index')
+ ))))return conflict
+ const linkedDose=entry.changes.some(c=>c.g==='doses')
+ const laterRefill=journal.slice(journal.indexOf(entry)+1).some(e=>!e.undone&&e.changes.some(c=>c.g==='stock')&&!e.changes.some(c=>c.g==='doses'))
+ for(const c of entry.changes){
+  const {g,id,field}=c
+  const before=undo?c.to:c.from,after=undo?c.from:c.to
+  if(g==='morning'&&id==='index'&&oldDay){
+   if(entry.changes.length===1)return 'This morning routine has reset. Today’s progress was left alone.'
+   continue
+  }
+  const row=s[g][id]
+  if(field&&!row)return conflict
+  const target=field?row:s[g],k=field||id
+  if(g==='stock'&&!linkedDose&&journal.slice(journal.indexOf(entry)+1).some(e=>!e.undone&&e.changes.some(d=>d.g==='stock')))return conflict
+  if(g==='stock'&&linkedDose){
+   if(!laterRefill&&typeof target[k]==='number')target[k]+=after-before
+   continue
+  }
+  if(g==='inbox'){
+   const n=(target[k]||0)+(after||0)-(before||0)
+   if(n<0)return conflict
+   if(n)target[k]=n;else delete target[k]
+   continue
+  }
+  if(g==='trips'&&c.n!==undefined){
+   if(row.list[c.n]!==c.label||row.checked.includes(c.n)!==before)return conflict
+   row.checked=after?[...row.checked,c.n]:row.checked.filter(v=>v!==c.n)
+   continue
+  }
+  if(!same(target[k],before))return conflict
+  if(after===undefined)delete target[k];else target[k]=duplicate(after)
+ }
+ const projected=Object.values(s.tasks)
+ if(projected.filter(t=>t.run&&!t.done).length>1)return 'Pause the running task first.'
+ for(const t of projected){
+  const seen=new Set([t.id])
+  for(let id=t.wait;id;id=s.tasks[id].wait){
+   if(!s.tasks[id]||seen.has(id))return 'Another task depends on this change. Review its Wait for setting first.'
+   seen.add(id)
+  }
+ }
+ if(med&&!confirm((undo?'Undo':'Redo')+' this medication change?\n'+entry.title+'\nPill count after change: '+(s.stock.count??'not set')+'\nOnly the record will change.'))return 'Canceled.'
+ const p=plus(),m=p.meds
+ items=projected
+ for(const k of ['trips','repeat','appointments'])p[k]=Object.values(s[k])
+ p.inbox=Object.entries(s.inbox).flatMap(([k,n])=>Array(n).fill(k.slice(1)))
+ for(const k of Object.keys(baseline.settings))delete p[k]
+ Object.assign(p,s.settings)
+ m.count=s.stock.count;m.log=Object.values(s.doses).sort((a,b)=>a.at-b.at)
+ if(med)m.next=m.log.at(-1)?.period==='Morning'?'Evening':'Morning'
+ Object.assign(routine,s.morning)
+ entry.undone=undo
+ replaying=true
+ try{persistRoutine();render()}finally{replaying=false}
+ return undo?'Undone.':'Redone.'
+}
+function historyPage(note=''){
+ page('Undo history')
+ say('Last 50 manual changes in this browser. Restoring a cloud copy clears this history. '+historyWarning)
+ if(note)say(note)
+ for(const entry of [...journal].reverse()){
+  const action=entry.undone?'Redo':'Undo'
+  const row=line(content,entry.title+'\n'+new Date(entry.at).toLocaleString(),button(action,()=>historyPage(applyChange(entry)),entry.undone?'gold':''))
+  if(entry.undone)row.className='reversed'
+ }
+}
+$('undoBtn').onclick=()=>historyPage()
+$('exitDesk').onclick=()=>desk.close()
+$('backDesk').onclick=$('toolsBtn').onclick=toolsMenu
+$('medBtn').onclick=()=>medPage()
+function toolsMenu(){
+ page('Tools',true)
+ const g=el('div',null,'toolGrid');content.append(g)
+ for(const [label,fn] of [['Where was I?',resumePage],['I’m stuck',()=>stuck(current)],['Waiting on',waitingPage],['Leaving home',trips],['Returning home',homePage],['Inbox',inbox],['Minimum mode',minimum],['Tomorrow',tomorrow],['Last time',lastTime],['Shopping list',shopping],['Why am I here?',purpose],['Medication log',()=>medPage()],['Recurring tasks',repeats],['Appointments',appointments],['Upcoming',upcoming],['Settings',settings]])g.append(button(label,fn))
+}
+function newTask(task,fields={}){const t={id:nextId++,task,min:plus().minutes,used:0,...fields};items.push(t);return t}
+function notes(t){
+ page('Where was I?');say(t.task)
+ const n=field('Resume here',t.note,'area')
+ go('Save and pause',()=>{pause(t);t.note=n.value.trim();commit()})
+}
+function resumePage(){
+ page('Where was I?')
+ if(current)go('Bookmark current task',()=>notes(current))
+ for(const x of queue().filter(x=>x.note))line(content,x.task+'\n'+x.note,button('Edit',()=>notes(x)),button('Resume',()=>{if(unavailable(x))return alert('This task is waiting. Check the Order Book.');pause(current);x.run=Date.now();commit()}))
+ if(!current&&!queue().some(x=>x.note))say('No paused tasks.')
+}
+function unavailable(x){return x.waiting||x.home||x.foldDue>Date.now()||future(x)||blocker(x)||holdReason(x)||pendingMorning(x)}
+function stuck(t){
+ page('I’m stuck')
+ if(!t){say('Choose a task to break down.');for(const x of queue())line(content,x.task,button('Choose',()=>stuck(x)));return}
+ say(t.task)
+ const steps={Shopping:['Check what you already have','Write down the quantity','Find the item','Check out'],Contact:['Find the contact','Write the first sentence','Call or send the message','Note the outcome'],Admin:['Open the relevant file or website','Find the required information','Fill in one section','Review and submit'],Home:['Gather what you need','Do one item','Finish one small area','Put supplies away'],Task:['Get the materials ready','Work on one piece for two minutes','Check what remains','Finish and put things away']}
+ const n=field('Edit steps · one per line',t.parts?.join('\n')||[t.action,...steps[category(t.task)]].filter(Boolean).join('\n'),'area')
+ go('Use these steps',()=>{t.parts=lines(n);commit()})
+}
+function lines(n){return n.value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean)}
+function waitingPage(){
+ page('Waiting on')
+ const task=field('What are you waiting for?'),who=field('Person or organization')
+ go('Track',()=>{if(task.value.trim()&&who.value.trim()){newTask(task.value.trim(),{waiting:who.value.trim()});commit(waitingPage)}})
+ for(const x of queue().filter(t=>t.waiting))line(content,x.task+' · '+x.waiting,button('Release',()=>{x.waiting='';commit(waitingPage)}))
+}
+function trips(){
+ page('Leaving home')
+ for(const t of plus().trips)line(content,t.name,button('Open',()=>trip(t)),button('Edit',()=>editTrip(t)))
+ go('New destination',()=>editTrip())
+}
+function editTrip(t){
+ page('Destination')
+ const dest=field('Destination',t?.name),list=field('Checklist · one per line',t?.list.join('\n'),'area')
+ go('Save',()=>{if(!dest.value.trim()||!lines(list).length)return
+ const v={name:dest.value.trim(),list:lines(list),checked:[]}
+ if(t)Object.assign(t,v);else plus().trips.push(v)
+ commit(trips)})
+}
+function trip(t){
+ page(t.name)
+ t.list.forEach((s,i)=>line(content,s,button(t.checked.includes(i)?'✓ Done':'Check',()=>{t.checked=t.checked.includes(i)?t.checked.filter(n=>n!==i):[...t.checked,i];commit(()=>trip(t))})))
+ go('Reset checklist',()=>{t.checked=[];commit(()=>trip(t))})
+ content.append(button('Hold tasks until home',homePage,'wide'))
+}
+function homePage(){
+ page('Returning home')
+ const held=queue().filter(x=>x.home)
+ if(held.length)go('I’m home · release '+held.length,()=>{held.forEach(x=>x.home=false);commit(homePage)})
+ for(const x of [...held,...queue().filter(x=>!x.home)])line(content,x.task,button(x.home?'Release':'Hold until home',()=>{x.home=!x.home;commit(homePage)}))
+}
+$('keepDump').onclick=()=>{const a=lines($('thoughts'));if(!a.length)return;plus().inbox.push(...a);$('thoughts').value='';$('dump').close();render('Saved to Inbox')}
+function inbox(){
+ page('Inbox')
+ if(!plus().inbox.length)say('Use Brain Dump → Save to Inbox to park thoughts here.')
+ plus().inbox.forEach((s,i)=>line(content,s,button('Make task',()=>{newTask(s,{quick:true});plus().inbox.splice(i,1);commit(inbox)}),button('Remove',()=>{plus().inbox.splice(i,1);commit(inbox)})))
+}
+function minimum(){
+ page('Minimum mode')
+ const a=queue().filter(x=>x.essential&&!future(x))
+ if(!a.length)say('Mark essential tasks in Capture or Edit → More options.')
+ for(const x of a)line(content,x.task,button(unavailable(x)?'Waiting':'Done',()=>{if(!unavailable(x)){finishOne(x);minimum()}}))
+}
+function nextDate(date){const d=new Date(date+'T12:00');d.setDate(d.getDate()+1);return localDay(d)}
+function tomorrow(){
+ const day=nextDate(routine.day)
+ page('Tomorrow');say(day)
+ const list=[...routine.steps,...schedule(day).steps,...plus().repeat.filter(r=>occurs(r,day)).map(r=>r.name),...items.filter(t=>!t.done&&[t.available,t.due?.slice(0,10),t.reminder?.slice(0,10)].includes(day)).map(t=>t.task),...plus().appointments.filter(a=>a.at.startsWith(day)).map(a=>a.at.slice(11)+' · '+a.name)]
+ for(const s of list)line(content,s)
+}
+function lastTime(){
+ page('Last time');const search=field('Search completed tasks'),box=el('div');content.append(box)
+ search.oninput=()=>{box.replaceChildren();const seen=new Set()
+ for(const t of items.filter(x=>x.done).sort((a,b)=>b.done-a.done)){
+ const k=t.task.toLowerCase()
+ if(!seen.has(k)&&k.includes(search.value.toLowerCase())){seen.add(k);line(box,t.task+'\n'+new Date(t.done).toLocaleString())}}
+ if(!seen.size)box.append(el('p','No matching completed tasks.'))}
+ search.oninput()
+}
+function shopping(){
+ page('Shopping list')
+ const n=field('Item')
+ go('Add item',()=>{if(n.value.trim()){newTask('Buy '+n.value.trim(),{quick:true});commit(shopping)}})
+ const groups=new Map()
+ for(const t of queue().filter(x=>category(x.task)==='Shopping')){
+ const k=t.task.replace(/^(buy|purchase|pick up)\s+/i,'').toLowerCase()
+ if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t)}
+ for(const [k,g] of groups)line(content,k+(g.length>1?' × '+g.length:''),button('Bought',()=>{if(g.some(unavailable))return alert('An item is waiting. Check the Order Book.');for(const t of g){pause(t);t.done=Date.now()}commit(shopping)}))
+}
+function purpose(){
+ page('Why am I here?');const n=field('I came here to…',plus().purpose)
+ go('Pin to dashboard',()=>{plus().purpose=n.value.trim();commit()})
+}
+function localStamp(d=new Date()){return localDay(d)+'T'+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function morningRecorded(){
+ return plus().meds.log.some(x=>x.period==='Morning'&&dayKey(routine.time,new Date(x.at))===routine.day)
+}
+function medPage(){
+ page('Medication log')
+ const m=plus().meds
+ say(m.count===null?'Pill count not set':m.count+' pills remaining')
+ const b=go('Log '+m.next,()=>record(m.next,Date.now()));b.className+=' dose'
+ if(routine.steps[routine.index]==='Log meds')content.append(button('Logged elsewhere · complete step',()=>{advanceMorning();desk.close()},'wide'))
+ say('Today · '+localDay())
+ for(const x of m.log.filter(x=>localDay(new Date(x.at))===localDay()))line(content,x.period+' · '+clockTime(x.at),button('Edit',()=>medEdit(x)))
+ content.append(button('Add missed entry',()=>medEdit(),'wide'),button('New pill count',()=>{
+ page('New pill count')
+ const n=field('Current count','','number');n.min=0
+ go('Save count',()=>{if(n.value!==''&&n.checkValidity()&&Number.isSafeInteger(+n.value)&&+n.value>=0){m.count=+n.value;commit(medPage)}})
+ },'wide'))
+ if(m.log.length&&localDay(new Date(m.log.at(-1).at))!==localDay())content.append(button('Edit last entry',()=>medEdit(m.log.at(-1)),'wide'))
+ say('Each new entry subtracts one. Editing a time or label leaves the count unchanged.')
+}
+function medEdit(x){
+ const m=plus().meds
+ page(x?'Edit entry':'Add missed entry')
+ const p=el('select');p.add(new Option('Morning','Morning'));p.add(new Option('Evening','Evening'));p.value=x?.period||m.next
+ content.append(p)
+ const n=field('Date and time',localStamp(x?new Date(x.at):new Date()),'datetime-local')
+ go(x?'Save correction':'Record entry',()=>{const at=Date.parse(n.value);if(!Number.isFinite(at)||at>Date.now())return alert('Enter a past or current time.');record(p.value,at,x)})
+}
+function record(period,at,x){
+ const m=plus().meds
+ if(x)Object.assign(x,{period,at})
+ else{
+ m.log.push({period,at})
+ if(m.count!==null)m.count--
+ }
+ m.log.sort((a,b)=>a.at-b.at)
+ m.next=m.log.at(-1).period==='Morning'?'Evening':'Morning'
+ if(!x&&period==='Morning'&&dayKey(routine.time,new Date(at))===routine.day&&routine.steps[routine.index]==='Log meds'){advanceMorning();medPage();return}
+ commit(medPage)
+}
+function occurs(r,d){return r.days.includes(new Date(d+'T12:00').getDay())&&d>=r.start}
+function repeats(){
+ page('Recurring tasks')
+ const n=field('Task'),when=field('Start date',routine.day,'date')
+ const weekDays=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],days=[]
+ const grid=el('div',null,'toolGrid');content.append(grid)
+ weekDays.forEach((name,i)=>{const b=button(name,()=>{const pos=days.indexOf(i);if(pos<0)days.push(i);else days.splice(pos,1);b.className=days.includes(i)?'gold':''});grid.append(b)})
+ go('Save repeat',()=>{if(!days.length||!n.value.trim()||!when.value||when.value<routine.day)return alert('Choose a task, days and a start date today or later.')
+ plus().repeat.push({name:n.value.trim(),days,start:when.value});commit(repeats)})
+ plus().repeat.forEach((r,i)=>line(content,r.name+' · '+r.days.map(d=>weekDays[d]).join(', '),button('Stop',()=>{plus().repeat.splice(i,1);commit(repeats)})))
+}
+function materialize(){
+ for(const r of plus().repeat){
+ let day=r.through?nextDate(r.through):r.start
+ while(day<=routine.day){
+ if(occurs(r,day))newTask(r.name,{repeatDay:day})
+ r.through=day;day=nextDate(day)
+ }
+ }
+}
+function appointments(){
+ page('Appointments')
+ const title=field('Appointment'),at=field('Start time','','datetime-local'),prep=field('Preparation minutes',0,'number'),travel=field('Travel minutes',0,'number')
+ go('Save appointment',()=>{
+ if(!title.value.trim()||!at.value||[prep,travel].some(n=>!n.value||+n.value<0||!Number.isInteger(+n.value)))return alert('Enter an appointment, time and minutes.')
+ plus().appointments.push({name:title.value.trim(),at:at.value,prep:+prep.value,travel:+travel.value});commit(appointments)})
+ plus().appointments.forEach((a,i)=>line(content,a.name+'\n'+new Date(a.at).toLocaleString(),button('Remove',()=>{plus().appointments.splice(i,1);commit(appointments)})))
+}
+function events(){
+ const out=[]
+ for(const t of items.filter(x=>!x.done)){
+ for(const k of ['reminder','due'])if(t[k])out.push({t,at:Date.parse(t[k]),name:(k==='due'?'Due · ':'')+t.task,k})
+ }
+ for(const a of plus().appointments){
+ const at=Date.parse(a.at),leave=at-a.travel*60000
+ if(a.prep)out.push({t:a,at:leave-a.prep*60000,name:'Get ready · '+a.name,k:'prep'})
+ if(a.travel)out.push({t:a,at:leave,name:'Leave · '+a.name,k:'leave'})
+ out.push({t:a,at,name:a.name,k:'start'})
+ }
+ return out.filter(e=>e.t['ack'+e.k]!==e.at).sort((a,b)=>a.at-b.at)
+}
+function upcoming(){
+ page('Upcoming commitments')
+ const a=events()
+ if(!a.length)say('No dated commitments.')
+ for(const e of a)line(content,e.name+'\n'+new Date(e.at).toLocaleString())
+ go('Add appointment',appointments)
+}
+function settings(){
+ page('Settings');const mins=field('Default task minutes',plus().minutes,'number'),reset=field('Routine reset time',routine.time,'time')
+ go('Save settings',()=>{if(!reset.value||!Number.isInteger(+mins.value)||+mins.value<1||+mins.value>1440)return alert('Enter a reset time and 1–1440 minutes.')
+ plus().minutes=+mins.value;routine.time=reset.value;persistRoutine();commit()})
+ say('Reminders display inside COMMAND. Automatic backups include medication entries and pill count when enabled.')
+}
+function extras(){
+ const p=plus(),pin=$('pinned'),box=$('alerts')
+ pin.replaceChildren();box.replaceChildren();alarmAt=Infinity
+ if(p.purpose)line(pin,p.purpose,button('Clear',()=>{p.purpose='';render()}))
+ const a=events(),now=Date.now()
+ for(const e of a){
+ if(e.at>now){alarmAt=e.at;line(box,'Next · '+e.name+' · '+reminderTime(e.at),button('View',upcoming));break}
+ line(box,e.name+' · '+reminderTime(e.at),button('Dismiss',()=>{e.t['ack'+e.k]=e.at;render()}))
+ }
+ const help=$('assist');help.replaceChildren()
+ if(current){
+ const t=current
+ if(t.note)$('step').textContent='Resume · '+t.note
+ if(t.parts?.length){
+ $('step').textContent=t.parts[0]
+ help.append(button('Step done',()=>{t.parts.shift();if(!t.parts.length)t.action='Steps finished. Tap Complete when ready.';render()},'gold'))
+ }
+ help.append(button('Bookmark',()=>notes(t)),button('I’m stuck',()=>stuck(t)))
+ }
+ if(routine.steps[routine.index]==='Log meds')$('advance').textContent=morningRecorded()?'Already logged':'Open log'
+ else $('advance').textContent='Complete step'
+ checkpoint()
+}
+
+function render(note,auto=false){
+automatic=auto
+refreshMorning()
+drawMorning()
+rollWeekly()
+materialize()
+drawWeekly()
+drawCycles()
+let open=queue(),waiting=open.filter(unavailable)
+waiting.forEach(pause)
+let ready=open.filter(x=>!waiting.includes(x)),q=ready.concat(waiting),t=current=ready[0],finished=items.filter(x=>x.done).sort((a,b)=>b.done-a.done)
+$('statusLine').textContent=t?.origin&&!quiet?weeklyLabel(t):quiet?'Focus':t?.run?'● Executing':'Active position'
+$('titleText').textContent=t?.task||(waiting.length?'Tasks waiting':'Order book clear')
+$('step').textContent=t?(t.action||'Start with a two-minute pass on this task.'):waiting.length?'See the order book for prerequisites.':'Capture a task to get your next action.'
+$('start').textContent=t?.run?'Pause':'Execute'
+$('done').disabled=$('start').disabled=!t
+$('halt').textContent=quiet?'Return':'Halt'
+$('count').textContent=q.length+' open'
+$('ratio').textContent=finished.length+' / '+items.length
+$('bar').value=finished.length/(items.length||1)
+$('volume').textContent=q.reduce((n,x)=>n+x.min,0)+' min estimated across open tasks'
+for(let [name,rows] of [['list',q],['historyList',finished]]){
+let box=$(name);box.replaceChildren()
+for(let x of rows){let row=document.createElement('article'),s=document.createElement('span'),e=document.createElement('em'),b=document.createElement('button')
+s.textContent=x.task;e.textContent=x.done?new Date(x.done).toLocaleString():[x.waiting?'Waiting on '+x.waiting:'',x.home?'Until home':'',x.essential?'Essential':'',x.repeatDay||'',x.quick?category(x.task):'',future(x)?'On '+x.available:'',x.min+'m',x.high?'High':'Normal',x.due?'Due '+new Date(x.due).toLocaleString():''].filter(Boolean).join(' · ')
+if(x.origin){
+ const label=document.createElement('em')
+ label.textContent=weeklyLabel(x)
+ label.style.color='var(--gold)'
+ s.append(label)
+}
+if(pendingMorning(x)){
+ let badge=document.createElement('em')
+ badge.textContent='Morning · Step '+(matchStep(x)+1)
+ badge.style.color='var(--gold)'
+ s.append(badge)
+}
+if(holdReason(x)){
+ const delay=document.createElement('em')
+ delay.textContent=holdReason(x)
+ delay.style.color='var(--gold)'
+ s.append(delay)
+}
+if(!x.done&&blocker(x)){
+ let lock=document.createElement('em')
+ lock.textContent='Waiting for · '+blocker(x).task
+ lock.style.color='var(--gold)'
+ s.append(lock)
+}
+s.append(e);b.textContent=x.done?'Undo':'Edit';b.onclick=()=>{if(x.done){
+ if(phase(x)==='move'){
+ const fold=sibling(x,'fold')
+ if(fold)delete fold.foldDue
+ }
+ delete x.recheck
+ delete x.checked
+ x.done=0
+ const k=matchStep(x)
+ if(k>=0&&k<routine.index&&dayKey(routine.time,new Date(x.lastMorning||0))===routine.day){
+ routine.index=k;persistRoutine()
+ }
+ render()}else openForm(x)};row.append(s)
+if(x.origin&&!x.done){
+ const actions=document.createElement('div'),done=document.createElement('button')
+ actions.style.cssText='display:grid;gap:4px;flex-shrink:0'
+ done.textContent='Done';done.className='gold'
+ done.disabled=!!unavailable(x)
+ done.onclick=()=>finishOne(x)
+ actions.append(done,b);row.append(actions)
+}else row.append(b)
+box.append(row)}}
+extras();automatic=false;save(note);tick();window.backupChanged?.()}
+function tick(){if(Date.now()>=Math.min(nextBell,alarmAt)){render(null,true);return}if(lastDay!==localDay()){lastDay=localDay();render(null,true);return}if(refreshMorning()){render(null,true);return}let t=current;$('clock').textContent='● '+new Date().toLocaleTimeString()
+let sec=t?Math.ceil((t.min*60000-t.used-(t.run?Date.now()-t.run:0))/1000):0
+$('timer').textContent=t?(sec<=0?'Time up':Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')):''}
+function openForm(x){edit=x;
+$('more').open=false;$('reminder').value=x?.reminder||'';$('waitingOn').value=x?.waiting||'';$('essential').checked=!!x?.essential;$('homeHold').checked=!!x?.home;
+$('heading').textContent=x?'Edit position':'Capture';$('remove').hidden=!x
+$('availLabel').hidden=!x?.quick;for(let k of ['task','action','due','available'])$(k).value=x?.[k]||''
+const select=$('wait')
+select.replaceChildren(new Option('None',''))
+for(const p of items){
+ if((!p.done||x?.wait===p.id)&&!dependsOn(p,x)){
+ select.add(new Option(p.task+(p.done?' (complete)':''),String(p.id)))
+ }
+}
+select.value=String(x?.wait||'')
+$('minutes').value=x?.min||plus().minutes;$('priority').selectedIndex=x?.high?1:0;$('modal').showModal()}
+$('add').onclick=()=>openForm()
+$('cancel').onclick=()=>$('modal').close()
+$('remove').onclick=()=>{const children=items.filter(t=>t.wait===edit.id)
+if(confirm(children.length?'Delete this task and remove it as a prerequisite for '+children.length+' task(s)?':'Delete this task?')){
+for(const t of children)t.wait=null
+items.splice(items.indexOf(edit),1);$('modal').close();render()}}
+$('entry').onsubmit=e=>{e.preventDefault();if(!$('task').value.trim())return
+let x=edit||{used:0,id:nextId++};Object.assign(x,{waiting:$('waitingOn').value.trim(),reminder:$('reminder').value,essential:$('essential').checked,home:$('homeHold').checked,available:$('available').value,wait:Number($('wait').value)||null,task:$('task').value.trim(),action:$('action').value.trim(),min:+$('minutes').value,high:!!$('priority').selectedIndex,due:$('due').value})
+if(!edit)items.push(x);$('modal').close();render()}
+$('start').onclick=()=>{let t=current;if(t.run)pause(t);else t.run=Date.now();render()}
+$('done').onclick=()=>{let t=current;pause(t);t.done=Date.now();if(quiet)$('halt').click();else render()}
+$('balance').onclick=()=>{pause(current);render('Rebalanced by deadline risk, priority, due date and duration.')}
+$('halt').onclick=()=>{quiet=!quiet;if(quiet)pause(current);document.body.classList.toggle('quiet',quiet);render()}
+window.addEventListener('pageshow',tick);window.addEventListener('focus',tick);render();setInterval(tick,1000)
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const endpoint='https://lzrrubpnakwrgcisrnnx.supabase.co'
+const publicKey='sb_publishable_0A2mEIL3Ne_67GZIECPYhg_OwAoVYnP'
+const linkKey=key+'-backup-link'
+let client,user,remote,enabled=false,busy=false,dirty=false,timerId,checked=false
+function snapshot(){return JSON.parse(JSON.stringify({version:1,items,routine,weekly}))}
+function valid(d){
+ if(d?.version!==1||!Array.isArray(d.items)||!Array.isArray(d.routine?.steps)||!d.weekly||typeof d.routine.time!=='string'||!/^\d{4}-\d\d-\d\d$/.test(d.weekly.through))return false
+ const map=new Map()
+ for(const x of d.items){
+  if(!x||!Number.isInteger(x.id)||map.has(x.id)||typeof x.task!=='string'||!(x.min>0))return false
+  map.set(x.id,x)
+ }
+ for(const x of d.items){
+  const seen=new Set()
+  for(let p=x;p;p=map.get(p.wait)){if(seen.has(p.id))return false;seen.add(p.id)}
+ }
+ return true
+}
+function showCloud(message){
+ $('cloudNote').textContent=message
+ $('cloudOpen').textContent='Cloud backup · '+(enabled?(dirty?'Pending':'On'):user?'Paused':'Sign in')
+ $('loginBox').hidden=!!user
+ $('accountBox').hidden=!user
+ $('identity').textContent=user?.email||''
+ $('remoteInfo').textContent=remote?'Cloud copy · '+remote.data.items.length+' tasks · '+new Date(remote.updated_at).toLocaleString():''
+ $('restoreCopy').hidden=!remote||!checked
+ $('pushCopy').hidden=!checked
+ $('pushCopy').textContent=enabled?'Back up now':remote?'Replace cloud copy':'Enable automatic backup'
+ for(const b of $('cloudPanel').querySelectorAll('button:not(#closeCloud)'))b.disabled=busy
+}
+function queueBackup(){
+ if(!enabled)return
+ dirty=true
+ showCloud('Changes pending')
+ clearTimeout(timerId)
+ timerId=setTimeout(()=>runCloud(()=>sendCopy(false)),900)
+}
+async function runCloud(fn){
+ if(busy)return
+ busy=true;showCloud('Working…')
+ let message
+ try{message=await fn()}catch(e){
+ message=e.message||'Could not reach Supabase.'
+ if(enabled){dirty=true;message+=' Changes pending. Retry when online.'}
+ }finally{
+ busy=false
+ showCloud(message||'Ready')
+ }
+}
+function table(){return client.from('command_backups')}
+function remember(){
+ localStorage.setItem(linkKey,JSON.stringify({id:user.id,stamp:remote.updated_at}))
+ enabled=true
+}
+async function inspectCopy(){
+ enabled=false;checked=false;remote=null
+ const result=await table().select('data,updated_at').eq('user_id',user.id).maybeSingle()
+ if(result.error)throw result.error
+ if(result.data&&!valid(result.data.data))throw Error('Unrecognized backup. No data changed.')
+ remote=result.data;checked=true
+ const link=JSON.parse(localStorage.getItem(linkKey)||'null')
+ if(remote&&link?.id===user.id&&link.stamp===remote.updated_at&&storage){
+  enabled=true
+  const canonical=v=>JSON.stringify(v,(_,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,x[k]])):x)
+  if(canonical(snapshot())!==canonical(remote.data)){queueBackup();return 'Local changes pending.'}
+  dirty=false;return 'Automatic backup is on.'
+ }
+ return remote?'Automatic backup paused. Choose which copy to keep.':'Enable backup to save this browser’s tasks and routines.'
+}
+async function sendCopy(manual){
+ if(!manual&&!dirty)return enabled?'Backup is on.':'Backup paused.';if(!checked||!user||(!enabled&&!manual))return
+ if(!storage)throw Error('Device storage unavailable. Backup paused.')
+ if(manual&&!enabled&&!confirm(remote?'Replace the cloud copy with this browser’s data and enable automatic backup?':'Send tasks, history, medication records and routine progress to '+user.email+' and automatically back up future changes?'))return 'No changes made.'
+ const data=snapshot()
+ if(!valid(data))throw Error('Local data could not be verified.')
+ dirty=false
+ const stamp=new Date(Math.max(Date.now(),remote?Date.parse(remote.updated_at)+1:0)).toISOString()
+ const values={updated_at:stamp,data}
+ const query=remote?table().update(values).eq('user_id',user.id).eq('updated_at',remote.updated_at):table().insert({...values,user_id:user.id})
+ const result=await query.select('updated_at').maybeSingle()
+ if(result.error?.code==='23505'||(!result.error&&!result.data)){
+  enabled=false;checked=false
+  throw Error('Cloud copy changed. Tap Check cloud before continuing.')
+ }
+ if(result.error)throw result.error
+ remote={data,updated_at:result.data.updated_at}
+ remember()
+ if(dirty){queueBackup();return 'New changes pending.'}
+ return 'Backup saved. Automatic backup is on.'
+}
+function restore(){
+ if(!checked||!remote||!storage||!valid(remote.data))return 'Cannot restore this copy.'
+ if(!confirm('Replace tasks and routines on this device with the displayed cloud copy? Unsaved changes and local undo history will be lost. Automatic backup will turn on.'))return 'Restore canceled.'
+ const d=remote.data,keys=[key,routineKey,weeklyKey,linkKey],old=keys.map(k=>localStorage.getItem(k))
+ try{
+  ;[d.items,d.routine,d.weekly].forEach((value,i)=>localStorage.setItem(keys[i],JSON.stringify(value)))
+  remember()
+ }catch(e){keys.forEach((k,i)=>old[i]===null?localStorage.removeItem(k):localStorage.setItem(k,old[i]));throw e}
+ localStorage.removeItem(journalKey)
+ location.reload()
+}
+$('cloudOpen').onclick=()=> $('cloudPanel').showModal()
+$('closeCloud').onclick=()=> $('cloudPanel').close()
+$('pushCopy').onclick=()=>runCloud(()=>sendCopy(true))
+$('restoreCopy').onclick=()=>runCloud(restore)
+$('checkCopy').onclick=()=>runCloud(inspectCopy)
+$('logout').onclick=()=>runCloud(async()=>{
+ enabled=false;checked=false;dirty=false;clearTimeout(timerId)
+ localStorage.removeItem(linkKey)
+ const {error}=await client.auth.signOut({scope:'local'})
+ if(error)throw error
+ remote=null;user=null
+ return 'Signed out.'
+})
+window.addEventListener('online',()=>{if(enabled&&dirty)queueBackup()})
+window.addEventListener('storage',e=>{if(e.key===linkKey&&!busy)location.reload()})
+const returnURL='https://kitkemble-hub.github.io/COMMAND/'
+$('mailForm').onsubmit=e=>{
+ e.preventDefault()
+ return runCloud(async()=>{
+ const email=$('mail').value.trim()
+ const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:returnURL}})
+ if(error)throw error
+ return 'Check your email. Open the newest link in this browser on this device.'
+ })
+}
+async function initCloud(){
+ const params=new URLSearchParams(location.search)
+ const code=params.get('code')
+ const failed=params.has('error')||new URLSearchParams(location.hash.slice(1)).has('error')
+ if((code||failed)&&!$('cloudPanel').open)$('cloudPanel').showModal()
+ if(!window.supabase){showCloud('Cloud connection unavailable. Reload when online.');$('loginBox').hidden=true;return}
+ client=window.supabase.createClient(endpoint,publicKey,{auth:{storageKey:'command-supabase-auth',flowType:'pkce',detectSessionInUrl:false,persistSession:true,autoRefreshToken:true}})
+ await runCloud(async()=>{
+ if(code||failed)history.replaceState(null,'',location.pathname)
+ if(failed)throw Error('The link is invalid or expired. Request a new one.')
+ const {data,error}=code?await client.auth.exchangeCodeForSession(code):await client.auth.getSession()
+ if(code&&(error||!data?.session))throw Error('Sign-in failed. Request a fresh link and open it in the same browser on this device.')
+ if(error)throw error
+ if(!data.session)return 'Sign in to back up or restore COMMAND.'
+ user=data.session.user
+ return inspectCopy()
+ })
+ client.auth.onAuthStateChange((event,session)=>{
+ if(event==='SIGNED_IN'&&session?.user.id!==user?.id)location.reload()
+ if(event==='SIGNED_OUT'&&user){enabled=false;checked=false;user=null;remote=null;clearTimeout(timerId);showCloud('Signed out. Tasks remain on this device.')}
+ })
+}
+
+window.backupChanged=queueBackup
+window.addEventListener('DOMContentLoaded',initCloud)
+</script></html>
