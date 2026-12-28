@@ -581,6 +581,8 @@ function notes(t){
 }
 function resumePage(){
  page('Where was I?')
+ const n=field('Task')
+ go('Add task',()=>{if(n.value.trim()){const t=newTask(n.value.trim());commit(()=>notes(t))}})
  if(current)go('Bookmark current task',()=>notes(current))
  for(const x of queue().filter(x=>x.note))line(content,x.task+'\n'+x.note,button('Edit',()=>notes(x)),button('Resume',()=>{if(unavailable(x))return alert('This task is waiting. Check the Order Book.');pause(current);x.run=Date.now();commit()}))
  if(!current&&!queue().some(x=>x.note))say('No paused tasks.')
@@ -616,12 +618,16 @@ function editTrip(t){
 }
 function trip(t){
  page(t.name)
+ const n=field('Item')
+ go('Add item',()=>{if(n.value.trim()){t.list.push(n.value.trim());commit(()=>trip(t))}})
  t.list.forEach((s,i)=>line(content,s,button(t.checked.includes(i)?'✓ Done':'Check',()=>{t.checked=t.checked.includes(i)?t.checked.filter(n=>n!==i):[...t.checked,i];commit(()=>trip(t))})))
  go('Reset checklist',()=>{t.checked=[];commit(()=>trip(t))})
  content.append(button('Hold tasks until home',homePage,'wide'))
 }
 function homePage(){
  page('Returning home')
+ const n=field('Task')
+ go('Add task',()=>{if(n.value.trim()){newTask(n.value.trim());commit(homePage)}})
  const held=queue().filter(x=>x.home)
  if(held.length)go('I’m home · release '+held.length,()=>{held.forEach(x=>x.home=false);commit(homePage)})
  for(const x of [...held,...queue().filter(x=>!x.home)])line(content,x.task,button(x.home?'Release':'Hold until home',()=>{x.home=!x.home;commit(homePage)}))
@@ -656,13 +662,24 @@ function lastTime(){
 }
 function shopping(){
  page('Shopping list')
- const n=field('Item')
- go('Add item',()=>{if(n.value.trim()){newTask('Buy '+n.value.trim(),{quick:true});commit(shopping)}})
+ const n=field('Item'),where=field('Where purchased'),when=field('Needed by','','datetime-local')
+ go('Add item',()=>{if(n.value.trim()){newTask('Buy '+n.value.trim(),{quick:true,where:where.value.trim(),due:when.value});commit(shopping)}})
  const groups=new Map()
  for(const t of queue().filter(x=>category(x.task)==='Shopping')){
- const k=t.task.replace(/^(buy|purchase|pick up)\s+/i,'').toLowerCase()
+ const name=t.task.replace(/^(buy|purchase|pick up)\s+/i,'').toLowerCase()
+ const k=JSON.stringify([name,t.where||'',t.due||''])
  if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t)}
- for(const [k,g] of groups)line(content,k+(g.length>1?' × '+g.length:''),button('Bought',()=>{if(g.some(unavailable))return alert('An item is waiting. Check the Order Book.');for(const t of g){pause(t);t.done=Date.now()}commit(shopping)}))
+ for(const g of groups.values()){
+ const name=g[0].task.replace(/^(buy|purchase|pick up)\s+/i,'').toLowerCase()
+ const places=[...new Set(g.map(t=>t.where).filter(Boolean))],dues=[...new Set(g.map(t=>t.due).filter(Boolean))]
+ const meta=[places.join(' · '),dues.map(d=>'Needed by '+new Date(d).toLocaleString()).join(' · ')].filter(Boolean).join('\n')
+ line(content,name+(g.length>1?' × '+g.length:'')+(meta?'\n'+meta:''),button('Edit',()=>editShop(name,g)),button('Bought',()=>{if(g.some(unavailable))return alert('An item is waiting. Check the Order Book.');for(const t of g){pause(t);t.done=Date.now()}commit(shopping)}))}
+}
+function editShop(k,g){
+ page('Shopping list')
+ say(k)
+ const where=field('Where purchased',g[0].where||''),when=field('Needed by',g[0].due||'','datetime-local')
+ go('Save',()=>{for(const t of g){t.where=where.value.trim();t.due=when.value}commit(shopping)})
 }
 function purpose(){
  page('Why am I here?');const n=field('I came here to…',plus().purpose)
