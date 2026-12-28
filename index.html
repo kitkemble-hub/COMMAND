@@ -1,0 +1,2059 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>COMMAND | New World Capital</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#061120"><link rel="icon" href="192.png"><link rel="apple-touch-icon" href="192.png">
+<style>
+*{box-sizing:border-box}body{background:#061120;color:#f8f5ee;font:15px Arial,sans-serif;margin:0;--gold:#e9ca87;--line:#283951;color-scheme:dark}main{max-width:1090px;margin:auto;padding:0 5% 50px}header,.row,nav,article{display:flex;align-items:center;justify-content:space-between;gap:10px}header{height:78px;border-bottom:1px solid var(--line);font:18px Georgia,serif;color:var(--gold)}time,small,label{font:11px monospace;letter-spacing:1.5px;text-transform:uppercase;color:#aec0d5}time{color:#8adbc4}h1{font:clamp(24px,5vw,40px) Georgia,serif;letter-spacing:.12em;margin:30px 0}button,input,select{font:inherit;border:1px solid #41536c;background:#10223a;color:inherit;border-radius:7px;padding:12px;min-height:46px;cursor:pointer}button:hover{border-color:var(--gold)}.gold{background:linear-gradient(115deg,#f8e4b4,#cfa658);color:#111e32;border:0;font-weight:bold}section,dialog{background:#0d1c31;border:1px solid var(--line);border-radius:14px;padding:24px;color:inherit}#hero{background:radial-gradient(ellipse at top right,#234069,transparent 75%),#0e2038;position:relative;overflow:hidden;border-color:#766949}#waves{position:absolute;right:0;bottom:0;width:60%;opacity:.38;pointer-events:none}#hero>*:not(svg){position:relative}h2{font:34px Georgia,serif;margin:22px 0 10px;overflow-wrap:anywhere}p{color:#bccee2;line-height:1.5;overflow-wrap:anywhere}nav{justify-content:start;margin-top:26px;flex-wrap:wrap}nav button{flex:1}b,#hero small{color:var(--gold)}aside{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-top:16px}article{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}article span{min-width:0}em{display:block;font:12px monospace;color:#a9bdd4;margin-top:6px}article button{font-size:13px}strong{font:36px Georgia;display:block;margin:24px 0 12px}progress{width:100%;accent-color:#d5ae60}dialog{width:min(420px,94%)}dialog::backdrop{background:#030b18dc}input,select{width:100%;margin:6px 0 16px;min-width:0}#msg{font-size:13px;color:#9cadc4}body.quiet aside,.quiet header,.quiet .top,.quiet #waves,.quiet #balance,.quiet #msg{display:none}.quiet main{margin:15vh auto}button:disabled{opacity:.45}
+@media(max-width:680px){aside{grid-template-columns:100%}section{padding:18px}h2{font-size:27px}header{font-size:16px;height:60px}nav{display:grid;grid-template-columns:1fr 1fr}time{letter-spacing:0}button{font-size:14px}.top button{padding:10px}h1{letter-spacing:.06em}#waves{width:100%}}
+header{height:96px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:76px;border-radius:50%}@media(max-width:680px){header{height:82px}.brand{gap:7px}.brand img{width:58px}header time{white-space:nowrap}.brand span{max-width:88px}}#morning{margin-bottom:16px;border-color:#665637;background:linear-gradient(110deg,#112944,#0d1c31)}#morning h2{font-size:26px;margin:18px 0}#morning button{flex-shrink:0}#morning progress{margin:6px 0 12px}#morning textarea{width:100%;background:#071728;color:inherit;border:1px solid #41536c;padding:12px;font:16px/1.5 Arial;border-radius:7px;margin-bottom:12px}.quiet #morning{display:none}#morning[hidden]{display:none}#brain{width:100%;margin-bottom:15px;color:var(--gold);border-color:#796844}.quiet #brain{display:none}#thoughts{font:16px/1.5 Arial;width:100%;background:#071728;color:inherit;border:1px solid #61758d;padding:12px;border-radius:7px}#preview{white-space:pre-line;color:var(--gold);font-size:14px}#dump h2{margin:0}#dump nav{margin-top:14px}#weekly{margin-bottom:16px;border-color:#57637b;background:linear-gradient(115deg,#102640,#0d1c31)}.quiet #weekly{display:none}#weekly .row{flex-wrap:wrap}#weekly h2{font-size:26px;margin:18px 0}#weekly button{flex-shrink:0}#weekly progress{margin:6px 0 12px}#cloudOpen{margin-top:16px;width:100%;color:var(--gold)}.quiet #cloudOpen{display:none}#cloudPanel h2{font-size:24px;margin:0}#cloudPanel button{margin:5px 0}#cloudPanel div:not(.row) button{width:100%}#identity{overflow-wrap:anywhere}#cloudNote{color:var(--gold)}#cycles{margin-bottom:16px;border-color:#b19662;color:var(--gold);padding:0 16px}#cycles article:last-child{border:0}#cycles button{flex-shrink:0}.foldActions{display:grid;gap:6px;flex-shrink:0}#cycles span{min-width:0}#cycles article{flex-wrap:wrap}#cycles span{flex:1 1 115px}#cycles .foldActions button{font-size:14px}#cycles:not([hidden]){border-color:#d5ae60}#dock,.duo,.toolGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#dock{grid-template-columns:repeat(3,1fr);margin-bottom:14px}
+#desk{width:min(95vw,530px);max-height:90dvh;overflow:auto;padding:20px}#desk h2{font-size:27px;margin:12px 0 18px}#desk h3{font:20px Georgia;color:var(--gold)}#desk p,#desk article{white-space:pre-line;overflow-wrap:anywhere}
+#desk article{flex-wrap:wrap;gap:8px}#desk article span{flex:1 1 120px}#desk button{overflow-wrap:anywhere}#desk textarea{display:block;width:100%;padding:10px;background:#081728;color:white;font:16px/1.5 Arial;border:1px solid #41536c;border-radius:7px;margin:8px 0 16px}#desk .wide,#backDesk,#keepDump{width:100%;margin:6px 0}#desk .dose{font:26px Georgia;min-height:90px}#desk .toolGrid button{text-align:left;color:#efd397}#pinned article,#alerts article{padding:14px;border:1px solid #88734a;border-radius:10px;margin-bottom:12px;background:#142741;overflow-wrap:anywhere}#alerts span,#pinned span{flex:1;min-width:0}#entry input[type=checkbox]{width:20px;min-height:20px;vertical-align:middle;margin:8px}#entry details{margin:12px 0}summary{cursor:pointer;padding:10px 0;color:var(--gold)}#desk [hidden],#entry [hidden]{display:none}.quiet #dock,.quiet #pinned,.quiet #alerts,.quiet #assist{display:none}#assist{margin-top:10px}#assist button{padding:9px}#desk input{font-size:16px}#desk button:disabled{opacity:.5}
+#pushOpen,#phone>button{width:100%;margin-top:12px}#pushOpen{color:var(--gold)}.quiet #pushOpen,#phone [hidden]{display:none}#phoneStatus{color:var(--gold)}body{background:radial-gradient(ellipse at 70% 0,#0d2644,transparent 65%),#05101e;min-height:100vh}
+main{max-width:1120px;padding:0 4.5% 40px}
+header{height:88px}.brand{font-variant:small-caps;font-size:22px;letter-spacing:.04em}
+#medBtn{width:50px;height:50px;flex:none;color:var(--gold);border:1px solid #c8a568;font:25px Georgia;background:linear-gradient(135deg,#193553,#0b192a);box-shadow:inset 0 0 0 3px #111f32,inset 0 0 0 4px #75603d}
+#medBtn:active{transform:scale(.95)}.top{margin:21px 0}.top h1{margin:0;flex:auto}#add{height:50px}
+#medBtn.flash{color:#071627;background:#e6c783}
+#departments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px}
+#departments button,#deptMenu button{display:flex;align-items:center;gap:13px;text-align:left;background:linear-gradient(116deg,#132b45,#091a2e);border-color:#344760;padding:18px;font:18px Georgia;min-height:75px}
+#departments button:hover,#deptMenu button:hover{border-color:var(--gold)}
+#departments svg{width:25px;flex:none;color:var(--gold)}
+#departments button:last-child{grid-column:1/-1;min-height:56px}
+#deptMenu{display:grid;gap:7px}#deptMenu button{justify-content:space-between;font:16px Arial;min-height:50px;padding:12px 14px}
+#deptMenu button:after{content:'›';color:var(--gold);font:22px Georgia}
+#deptHeading{margin:25px 0 14px;display:flex;justify-content:space-between;align-items:center}
+#quickBook{font:13px Arial;min-height:42px;color:var(--gold);padding:8px 12px}
+#hero{margin-bottom:12px}#morning{padding:14px 18px;margin:10px 0}#morning h2{font-size:20px;margin:9px 0}#morning progress{height:6px;margin:3px 0}#resetLabel{display:none}
+#nextAppointment:not(:empty),#sequence:not(:empty){margin:10px 0;border-left:2px solid var(--gold);padding:0 12px;background:#102137}
+#nextAppointment article,#sequence article{border:0;padding:12px 0}#nextAppointment span,#sequence span{white-space:pre-line;overflow-wrap:anywhere;min-width:0}
+#assist:empty{display:none}#assist{display:flex;gap:5px;flex-wrap:wrap}#assist button{font-size:13px;min-height:40px}
+#desk{border-color:#75603d;max-height:88dvh;background:#0c1c31}#desk h2{color:var(--gold)}
+#desk #content section{padding:12px}#desk #content article button{padding:9px}
+#desk #content article span{min-width:0}#desk #content b{overflow-wrap:anywhere}
+#desk a{display:block;text-decoration:none;text-align:center;padding:14px;border-radius:7px}#desk .toolsLink{color:var(--gold);text-align:left}
+#desk summary{padding:16px 0}.quiet #departments,.quiet #deptHeading,.quiet #nextAppointment,.quiet #sequence,.quiet #adminStatus{display:none}
+#adminStatus{color:#a8bdd3;font:12px monospace;background:transparent;border:0;min-height:38px;text-align:left;padding:0}
+[hidden]{display:none!important}
+@media(max-width:730px){#departments{grid-template-columns:1fr 1fr;gap:8px}#departments button{align-items:start;flex-direction:column;gap:10px;padding:14px 12px;font-size:16px;min-height:92px;overflow-wrap:anywhere}#departments button:last-child{flex-direction:row;align-items:center}#departments svg{width:21px}.brand{font-size:17px}header{height:74px}.top{gap:7px;margin:16px 0}.top h1{font-size:clamp(17px,5.3vw,26px);letter-spacing:.05em}#add{font-size:13px;height:46px;padding:7px}#medBtn{width:46px;height:46px}.brand span{max-width:116px}#morning{padding:12px}#morning button{font-size:13px;padding:9px}}
+#desk.fullApp{width:min(95vw,740px)}#desk #content #ledger article{flex-wrap:nowrap}#desk #content #ledger article span{flex:1;min-width:0}#brief{font:13px Arial;color:var(--gold);background:transparent;border-color:#715c3a;min-height:42px}#deptHeading{position:relative}#deptHeading:after{content:'';background:#39465a;flex:1;height:1px;order:1}#quickBook{order:2}body.quiet .top{display:flex;justify-content:flex-end;margin:0 0 8px}body.quiet .top h1,body.quiet #add{display:none}.quiet main{margin-top:5vh}#desk #ledger article span{white-space:normal}#desk #content .foldActions button{width:100%}#evening{margin:10px 0;padding:16px;border:1px solid #a88c55;border-radius:16px;background:#10243b}#evening h2{font-size:22px;margin:12px 0;overflow-wrap:anywhere}#evening .duo{display:flex;gap:8px;margin-top:8px}#evening button{flex:1;padding:12px 6px}#evening [hidden],#evening[hidden],.quiet #evening{display:none}#desk #content #ledger #list article{display:block;padding:15px 0}
+#list article>span{display:block;overflow-wrap:anywhere;font-size:17px;line-height:1.35}
+#list article em{display:block;font:13px/1.5 Arial;color:#e5c682;margin:5px 0 10px}
+#list .orderTools{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+#desk #list .orderTools>*{flex:1 0 40px;min-height:44px;padding:6px 4px;margin:0;font-size:15px;width:auto}
+#desk #list .orderTools select{flex-basis:58px}
+#desk #list .orderTools button:last-child{flex-basis:52px}
+#clock{display:flex;gap:6px}#clock button{white-space:nowrap;padding:8px 12px;min-height:44px;font:14px Arial;color:#bed1e7;font-variant-numeric:tabular-nums}
+#clock [aria-pressed=true]{color:#091a30;background:var(--gold);border-color:var(--gold);font-weight:bold}
+@media(max-width:655px){header{height:auto;padding:10px 0;flex-wrap:wrap}.brand span{max-width:none}.brand img{width:42px;height:42px}#clock{width:100%}#clock button{flex:1;padding:6px 2px;font-size:14px}}
+article.sortable{position:relative;padding-left:42px!important;min-height:52px}
+article.sortable button.grip,#desk #content article.sortable button.grip{position:absolute;top:50%;left:0;transform:translateY(-50%);width:38px;min-height:46px;padding:0;font:25px/1 system-ui;color:#e9ca87;background:transparent;border:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+article.dragging{outline:1px solid var(--gold);background:#203d5a!important;border-radius:8px}
+article.dropBefore{box-shadow:inset 0 3px #8adbc4!important}
+article.dropAfter{box-shadow:inset 0 -3px #8adbc4!important}
+.draftList article{font-size:15px;padding:9px 0;white-space:pre-wrap}
+#list article.sortable .orderTools{margin-left:-40px}
+#list article.sortable button.grip{top:12px;transform:none}
+#list article.sortable>span{min-height:47px}
+</style>
+<main><header><div class=brand><img src="192.png" alt=""><span>New World Capital</span></div><div id=clock role=group aria-label="Select local time"><button id=zoneCT title="US Central time"></button><button id=zoneUK title="British time"></button></div></header>
+<div class="row top"><h1>COMMAND</h1><button class=gold id=add>＋ Capture</button><button id=medBtn>M</button></div>
+<div hidden><button id=undoBtn>Undo</button><button id=brain>Brain Dump</button></div>
+<div id=pinned></div><div id=alerts aria-live=polite></div>
+<dialog id=desk aria-labelledby=deskTitle>
+<div class=row><small>NEW WORLD CAPITAL</small><button id=exitDesk>Close</button></div>
+<h2 id=deskTitle></h2><div id=content></div><button id=backDesk>Back to department</button>
+</dialog>
+
+<dialog id=dump aria-labelledby=dumpTitle><h2 id=dumpTitle>Brain Dump</h2>
+<p>One thought per line. Type or use your keyboard microphone.</p>
+<textarea id=thoughts autofocus rows=4 placeholder="Call the dentist tomorrow" aria-label="Thoughts"></textarea>
+<p id=preview aria-live=polite></p><small>Default minutes · Editable later</small>
+<button id=keepDump>Save to Inbox</button><nav><button class=gold id=sendDump>Add to book</button><button id=cancelDump>Cancel</button></nav></dialog>
+<section id=cycles hidden aria-live=polite></section>
+<section id="evening" hidden>
+<div class=row><small>Evening routine</small><b id=nightCount></b></div>
+<h2 id=nightTitle></h2>
+<div class=duo><button id=nightReview>Review tomorrow</button><button id=nightAdvance class=gold>Complete step</button></div>
+<div class=duo><button id=nightAdd>Add for today</button><button id=nightEdit>Edit routine</button></div>
+</section>
+<section id="morning">
+<div class=row><small>Morning routine</small><b id="position"></b></div>
+<div id="routineView" hidden>
+<div class=row><h2 id="nextStep"></h2><button class=gold id="advance">Complete step</button></div>
+<progress id="morningBar"></progress>
+<small id="resetLabel"></small>
+</div></section>
+<div id=sequence></div><div id=nextAppointment></div><section id=weekly hidden><div class=row><small>Weekly tasks</small><b id=weeklyCount></b></div></section>
+<section id=hero><svg id=waves viewBox="0 0 600 260" aria-hidden=true></svg>
+<div class=row><small id=statusLine></small><b id=timer></b></div>
+<h2 id=titleText></h2><p id=step></p>
+<nav><button class=gold id=start>Execute</button><button id=done>Complete</button><button id=balance>Rebalance</button><button id=halt>Halt</button></nav><div id=assist class=duo></div></section>
+<div id=deptHeading><button id=brief>CEO briefing</button><button id=quickBook>Order Book</button></div><div id=departments></div>
+<button id=adminStatus>Administration</button>
+<div id=storageRoom hidden><section id=ledger><div class=row><small>Order book</small><b id=count></b></div><div id=list></div></section>
+<section id=executions><small>Execution history</small><strong id=ratio></strong><progress id=bar></progress><p id=volume></p><div id=historyList></div></section></div>
+<button hidden id=pushOpen>Phone reminders</button>
+<dialog id=phone aria-labelledby=phoneTitle>
+<div class=row><small>New World Capital</small><button id=phoneClose>Close</button></div>
+<h2 id=phoneTitle>Phone reminders</h2>
+<p id=phoneStatus role=status></p>
+<button class=gold id=enablePhone>Enable on this phone</button>
+<button id=testPhone hidden>Send test notification</button>
+<button id=disablePhone hidden>Turn off on this phone</button>
+<p>Schedules laundry, towels, dated tasks and appointments through Supabase. Alerts use general labels to keep task details off your lock screen.</p>
+<p>Wait for “Scheduled” before closing COMMAND after changes. Delivery may be delayed.</p>
+</dialog>
+<button hidden id=cloudOpen>Cloud backup · Sign in</button>
+<dialog id=cloudPanel aria-labelledby=cloudTitle>
+<div class=row><h2 id=cloudTitle>Cloud backup</h2><button id=closeCloud>Close</button></div>
+<p id=cloudNote role=status>Connecting…</p>
+<div id=loginBox>
+<form id="mailForm">
+<label>Email<input type="email" id="mail" autocomplete="email" required></label>
+<button class="gold" type="submit">Email me a sign-in link</button>
+<p>Open the email link in this same browser on this device.</p>
+</form>
+
+</div>
+<div id=accountBox hidden>
+<b id=identity></b><p id=remoteInfo></p>
+<button id=pushCopy class=gold hidden>Enable automatic backup</button>
+<button id=restoreCopy hidden>Restore cloud copy</button>
+<button id=checkCopy>Check cloud</button>
+<button id=logout>Sign out</button>
+<p>Signing out leaves local tasks on this device.</p>
+</div>
+</dialog>
+<p id=msg role=status></p></main>
+<dialog id=modal><form id=entry><h2 id=heading>Capture</h2>
+<label>Task<input required maxlength=180 id=task autofocus></label>
+<label>First action (optional)<input id=action maxlength=180></label>
+<label>Minutes<input id=minutes type=number min=1 max=1440 required value=15></label>
+<label>Priority<select id=priority><option>Normal</option><option>High</option></select></label>
+<label>Wait for (optional)<select id=wait></select></label>
+<label id=availLabel hidden>Available from<input id=available type=date></label>
+<label>Due (optional)<input type=datetime-local id=due></label>
+<details id=more><summary>More options</summary>
+<label>Reminder<input id=reminder type=datetime-local></label>
+<label>Waiting on<input id=waitingOn></label>
+<label><input id=essential type=checkbox> Essential</label>
+<label><input id=homeHold type=checkbox> Hold until home</label>
+</details><nav><button class=gold>Save</button><button type=button id=cancel>Cancel</button><button type=button id=remove>Delete</button></nav></form></dialog>
+<script>
+const $=id=>document.getElementById(id),key='nwc-command-v1'
+let current;let items=[],edit,quiet=false,storage=true
+try{items=JSON.parse(localStorage.getItem(key)||'[]')}catch{storage=false}
+let nextId=items.reduce((n,t)=>Math.max(n,t.id||0),0)+1
+for(const t of items)if(!t.id)t.id=nextId++
+function parentTask(t){return items.find(p=>p.id===t?.wait)}
+function blocker(t){const p=parentTask(t);return p&&!p.done?p:null}
+function dependsOn(t,target){
+ if(!target)return false
+ for(let p=t;p;p=parentTask(p))if(p===target)return true
+ return false
+}
+const routineKey=key+'-morning'
+let routine=null
+try{routine=JSON.parse(localStorage.getItem(routineKey)||'null')}catch{storage=false}
+const zones={CT:'America/Chicago',UK:'Europe/London'}
+const zoneKey=key+'-clock-zone'
+let zone=Intl.DateTimeFormat().resolvedOptions().timeZone==='Europe/London'?'UK':'CT'
+try{const saved=localStorage.getItem(zoneKey);if(Object.hasOwn(zones,saved))zone=saved}catch{}
+const timeParts=Object.fromEntries(Object.entries(zones).map(([label,timeZone])=>[label,new Intl.DateTimeFormat('en-GB',{timeZone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'})]))
+function wall(ms=Date.now(),z=zone){
+ const fields={}
+ for(const part of timeParts[z].formatToParts(+ms))fields[part.type]=part.value
+ return fields.year+'-'+fields.month+'-'+fields.day+'T'+fields.hour+':'+fields.minute+':'+fields.second
+}
+function dateShift(day,n){return new Date(Date.parse(day+'T12:00Z')+n*86400000).toISOString().slice(0,10)}
+function localDay(ms=Date.now()){return wall(ms).slice(0,10)}
+function localStamp(ms=Date.now()){return wall(ms).slice(0,16)}
+const parsedTimes=new Map()
+function zoneParse(value,z=zone){
+ if(typeof value!=='string'||!/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d+)?)?$/.test(value))return Date.parse(value)
+ const id=z+value
+ if(parsedTimes.has(id))return parsedTimes.get(id)
+ const base=Date.parse(value+'Z')
+ if(!Number.isFinite(base))return NaN
+ const candidates=[-1,1].map(dir=>{
+  const sample=Math.floor(base/1000)*1000+dir*86400000
+  return base-(Date.parse(wall(sample,z)+'Z')-sample)
+ }).sort((a,b)=>a-b)
+ // Earlier occurrence for an overlap, forward by the gap for a missing hour.
+ const result=candidates.find(t=>wall(t,z).slice(0,16)===value.slice(0,16))??candidates[1]
+ if(parsedTimes.size>512)parsedTimes.clear()
+ parsedTimes.set(id,result)
+ return result
+}
+function stamp(value){
+ const ms=typeof value==='string'?zoneParse(value):value
+ return new Date(ms).toLocaleString('en-US',{timeZone:zones[zone],month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'})
+}
+function dayKey(time,now=Date.now()){
+ const date=localDay(now)
+ return +now<zoneParse(date+'T'+time)?dateShift(date,-1):date
+}
+function drawClocks(){
+ const now=Date.now()
+ for(const z of ['CT','UK']){
+  const b=$('zone'+z),str=wall(now,z),h=+str.slice(11,13)
+  const text=(zone===z?'✓ ':'')+z+' · '+(h%12||12)+str.slice(13,16)+(h>=12?' PM':' AM')
+  if(b.textContent!==text)b.textContent=text
+  b.setAttribute('aria-pressed',String(zone===z))
+ }
+}
+function switchZone(z){
+ if(z===zone)return
+ zone=z
+ try{localStorage.setItem(zoneKey,z)}catch{storage=false}
+ lastDay=localDay()
+ render('Using '+z+' time on this device.',true)
+}
+for(const z of ['CT','UK'])$('zone'+z).onclick=()=>switchZone(z)
+
+function persistRoutine(){
+ try{localStorage.setItem(routineKey,JSON.stringify(routine))}catch{storage=false}
+}
+function refreshMorning(){
+ if(!routine)return false
+ const day=dayKey(routine.time)
+ if(day===routine.day)return false
+ const prior=routine.day,p=plus()
+ if(prior){
+  const records=routine.recentDays??={}
+  records[prior]={index:routine.index,checked:routine.checkedToday||[],steps:routine.steps,evening:p.eveningDay?.day===prior?p.eveningDay:null,order:p.dayOrder?.day===prior?p.dayOrder:null}
+  for(const k of Object.keys(records))if(k<dateShift(day,-2)||k>dateShift(day,2))delete records[k]
+  const prev=records[day]
+  if(prev||day<prior){
+   routine.day=day
+   const done=prev?[...prev.steps.slice(0,prev.index),...prev.checked]:[]
+   routine.index=0
+   while(routine.index<routine.steps.length&&done.includes(routine.steps[routine.index]))routine.index++
+   routine.checkedToday=routine.steps.slice(routine.index).filter(x=>done.includes(x))
+   p.eveningDay=prev?.evening||null;p.dayOrder=prev?.order||null
+   persistRoutine();return true
+  }
+ }
+ if(routine.nextSteps){routine.steps=routine.nextSteps;routine.nextSteps=null}
+ routine.day=day
+ routine.index=0;routine.checkedToday=[]
+ persistRoutine()
+ return true
+}
+function drawMorning(){
+
+ $('routineView').hidden=!routine
+ if(!routine)return
+ const {steps,time,day}=routine,index=steps.length-mornings().length
+ $('position').textContent=index+' / '+steps.length
+ $('nextStep').textContent=firstMorning()||'Morning complete'
+ $('advance').hidden=index===steps.length
+ $('morningBar').value=index/steps.length
+ $('resetLabel').textContent=day+' · Resets at '+time+' '+zone
+}
+if(!routine){
+ routine={steps:['Take meds','Log meds','Make bed','Admin','Groom','Dress','Makeup or moisturizer','Review tasks'],time:'02:00',day:dayKey('02:00'),index:0}
+ persistRoutine()
+}
+function matchStep(t){
+ if(!routine||t.done)return -1
+ return routine.steps.findIndex(s=>s.toLowerCase()===t.task.trim().toLowerCase())
+}
+function pendingMorning(t){return matchStep(t)>=0&&!morningDone(matchStep(t))&&linkedTask(matchStep(t))===t}
+$('advance').onclick=()=>{if(firstMorning()==='Log meds'&&!morningRecorded()){medPage();return}advanceMorning()}
+let dailyRows=[],activeStep=null
+function manualOrder(){
+ const v=plus().dayOrder
+ return v?.day===routine.day?v.keys:[]
+}
+function ordered(list,key){
+ const positions=new Map(manualOrder().map((k,i)=>[k,i]))
+ return list.sort((a,b)=>(positions.get(key(a))??Infinity)-(positions.get(key(b))??Infinity))
+}
+function morningDone(i){
+ return i<routine.index||(routine.checkedToday||[]).includes(routine.steps[i])
+}
+function mornings(){
+ return ordered(routine.steps.map((_,i)=>i).filter(i=>!morningDone(i)),i=>'m:'+routine.steps[i])
+}
+function firstMorning(){const pending=mornings();return routine.steps[pending.find(i=>!waits(linkedTask(i)))??pending[0]]}
+function linkedTask(i){return items.find(t=>matchStep(t)===i&&!future(t))}
+function waits(t){
+ if(!t)return ''
+ return blocker(t)?'Waiting for '+blocker(t).task:t.waiting?'Waiting on '+t.waiting:t.home?'Until home':future(t)?'Available '+t.available:t.foldDue>Date.now()?'Available '+clockTime(t.foldDue):holdReason(t)
+}
+function advanceMorning(){
+ if(refreshMorning()){render(null,true);return}
+ const i=routine.steps.indexOf(firstMorning())
+ if(i>=0)completeMorning(i)
+}
+function completeMorning(i){
+ if(morningDone(i))return
+ const task=linkedTask(i)
+ if(waits(task))return alert(waits(task))
+ if(task){pause(task);task.done=task.lastMorning=Date.now()}
+ const done=new Set(routine.checkedToday||[])
+ done.add(routine.steps[i])
+ while(routine.index<routine.steps.length&&done.delete(routine.steps[routine.index]))routine.index++
+ routine.checkedToday=[...done]
+ persistRoutine();render()
+}
+function seqPending(k){
+ const s=plus()[k]
+ return s?ordered(s.steps.map((_,i)=>i).filter(i=>i>=s.i&&!s.checked?.includes(i)),i=>'s:'+k+':'+i+':'+s.steps[i]):[]
+}
+function makeRows(open){
+ const rows=[],linked=new Set()
+ for(const i of mornings()){
+  const name=routine.steps[i],task=linkedTask(i)
+  if(task)linked.add(task)
+  rows.push({key:'m:'+name,name,kind:'Morning',task,i,wait:waits(task)})
+ }
+ for(const t of open)if(!linked.has(t))rows.push({key:'t:'+t.id,name:t.task,kind:t.origin?weeklyLabel(t):t.repeatDay?'Recurring · '+t.repeatDay:'Task',task:t,wait:waits(t)})
+ for(const [k,[kind]] of Object.entries(workflows)){
+  for(const i of seqPending(k)){
+   const name=plus()[k].steps[i]
+   rows.push({key:'s:'+k+':'+i+':'+name,name,kind,k,i,wait:''})
+  }
+ }
+ const {state,all}=nightPlan()
+ for(const name of all)if(!state.done.includes(name))rows.push({key:'e:'+name,name,kind:'Evening',wait:nightOpen()?'':'Available at 4 PM'})
+ return ordered(rows,r=>r.key)
+}
+function finishRow(r){
+ if(refreshMorning()){render(null,true);return}
+ if(!dailyRows.includes(r)||r.wait)return
+ if(r.kind==='Morning'){
+  if(r.name==='Log meds'&&!morningRecorded())return medPage()
+  return completeMorning(r.i)
+ }
+ if(r.kind==='Evening'){
+  if(r.name==='Log evening meds'&&!eveningLogged())return medPage()
+  nightDone(r.name);render();return
+ }
+ if(r.k)return advanceSeq(r.k,false,r.i)
+ finishOne(r.task)
+}
+function shiftEntry(a,i,j){
+ if(i!==j&&i>=0&&j>=0&&i<a.length&&j<a.length)a.splice(j,0,a.splice(i,1)[0])
+ return a
+}
+function sortGrip(rows,move){
+ if(rows.length<2||!rows[0].prepend)return
+ for(const row of rows){
+  if(row._grip)continue
+  row._grip=true
+  const h=el('button','⠿','grip')
+  h.type='button';h.title='Drag to reorder'
+  h.setAttribute('aria-label','Move '+row.textContent.trim().split('\n')[0].slice(0,65))
+  row.classList.add('sortable');row.prepend(h)
+  h.oncontextmenu=e=>e.preventDefault()
+  h.onkeydown=e=>{
+   if(!['ArrowUp','ArrowDown'].includes(e.key))return
+   e.preventDefault()
+   const i=rows.indexOf(row),j=i+(e.key==='ArrowUp'?-1:1)
+   if(rows[j])move(i,j)
+  }
+  h.onpointerdown=e=>{
+   if(e.button!==0||e.isPrimary===false||!row.isConnected)return
+   e.preventDefault()
+   const id=e.pointerId,i=rows.indexOf(row),parent=row.parentNode
+   const scroll=row.closest('dialog')||document.scrollingElement
+   let y=e.clientY,frame=0,j=i,old=null,started=false,closed=false
+   const start=y
+   h.setPointerCapture(id)
+   function clear(){
+    if(old)old.classList.remove('dropBefore','dropAfter')
+    old=null
+   }
+   function target(){
+    if(rows.some(r=>!r.isConnected||r.parentNode!==parent)){end(false);return}
+    let dest=i
+    rows.forEach((r,n)=>{
+     const b=r.getBoundingClientRect(),mid=(b.top+b.bottom)/2
+     if(n<i&&y<mid)dest=Math.min(dest,n)
+     if(n>i&&y>mid)dest=n
+    })
+    if(dest!==j){
+     clear();j=dest
+     if(i!==j){old=rows[j];old.classList.add(j<i?'dropBefore':'dropAfter')}
+    }
+   }
+   function loop(){
+    if(closed)return
+    if(!row.isConnected||(row.getClientRects&&!row.getClientRects().length)){end(false);return}
+    const b=scroll===document.scrollingElement?{top:0,bottom:innerHeight}:scroll.getBoundingClientRect()
+    const low=Math.min(b.bottom,innerHeight)-54,high=Math.max(0,b.top)+54
+    if(y<high||y>low)scroll.scrollTop+=Math.max(-14,Math.min(14,(y<high?y-high:y-low)*0.32))
+    target()
+    if(!closed)frame=requestAnimationFrame(loop)
+   }
+   function end(commitMove){
+    if(closed)return
+    closed=true;cancelAnimationFrame(frame);clear()
+    row.classList.remove('dragging')
+    h.onpointermove=h.onpointerup=h.onpointercancel=h.onlostpointercapture=null
+    if(h.hasPointerCapture(id))h.releasePointerCapture(id)
+    if(commitMove&&started&&i!==j&&row.isConnected)move(i,j)
+   }
+   h.onpointermove=v=>{
+    if(v.pointerId!==id)return
+    y=v.clientY
+    if(!started&&Math.abs(y-start)>4){started=true;row.classList.add('dragging');loop()}
+   }
+   h.onpointerup=v=>{if(v.pointerId===id){y=v.clientY;if(started)target();end(true)}}
+   h.onpointercancel=h.onlostpointercapture=()=>end(false)
+  }
+ }
+}
+function articleRows(box=content){return Array.from(box.children).filter(n=>n.tagName==='ARTICLE'&&!n._grip)}
+function withScroll(fn){
+ const top=desk.scrollTop
+ const fields=()=>Array.from(content.querySelectorAll('input,textarea,select'))
+ const before=fields().map(f=>f.value)
+ const selected=Array.from(content.querySelectorAll('.toolGrid button.gold')).map(b=>b.textContent)
+ fn()
+ fields().forEach((f,i)=>{if(before[i]!=null)f.value=before[i]})
+ for(const b of content.querySelectorAll('.toolGrid button'))if(selected.includes(b.textContent)&&!b.classList.contains('gold'))b.click()
+ desk.scrollTop=top
+}
+function checklistMove(value,i,j){
+ const order=shiftEntry(value.list.map((_,n)=>n),i,j)
+ value.checked=order.flatMap((old,n)=>value.checked.includes(old)?[n]:[])
+ shiftEntry(value.list,i,j)
+}
+function listGroup(values,back,check=null){
+ const rows=articleRows().slice(-values.length)
+ if(!values.length||rows.length!==values.length)return
+ rows.forEach(r=>r._handled=true)
+ sortGrip(rows,(i,j)=>withScroll(()=>{
+  if(check)checklistMove(check,i,j)
+  else shiftEntry(values,i,j)
+  commit(back)
+ }))
+}
+function todayGroup(keys,back){
+ const rows=articleRows().slice(-keys.length)
+ if(!keys.length||rows.length!==keys.length)return
+ rows.forEach(r=>r._handled=true)
+ sortGrip(rows,(i,j)=>withScroll(()=>{
+  if(refreshMorning()){render(null,true);back();return}
+  const subset=new Set(keys),moved=shiftEntry(keys.slice(),i,j)
+  if(dailyRows.filter(x=>subset.has(x.key)).length!==keys.length){back();return}
+  plus().dayOrder={day:routine.day,keys:dailyRows.map(x=>subset.has(x.key)?moved.shift():x.key)}
+  commit(back)
+ }))
+}
+function draftList(input,holder){
+ if(!input.addEventListener)return
+ const area=el('div','','draftList')
+ holder.after(area)
+ function rebuild(){
+  const raw=input.value.split(/\r?\n/),slots=raw.map((v,i)=>v.trim()?i:-1).filter(n=>n>=0)
+  area.replaceChildren()
+  if(slots.length<2)return
+  const rows=slots.map(n=>line(area,raw[n]))
+  sortGrip(rows,(i,j)=>{
+   if(input.value.split(/\r?\n/).join('\n')!==raw.join('\n'))return rebuild()
+   const moved=shiftEntry(slots.map(n=>raw[n]),i,j)
+   slots.forEach((n,k)=>raw[n]=moved[k])
+   input.value=raw.join('\n')
+   input.dispatchEvent(new Event('input',{bubbles:true}))
+  })
+ }
+ input.refreshRows=rebuild;input.addEventListener('input',rebuild);rebuild()
+}
+function displayKey(value){
+ let n=2166136261
+ for(const c of String(value))n=Math.imul(n^c.codePointAt(0),16777619)
+ return (n>>>0).toString(36)
+}
+function viewOrder(nodes,section,identify){
+ section=displayKey(section)
+ if(nodes.length<2||!nodes[0].prepend)return
+ const seen=new Map(),ids=new Map()
+ for(const n of nodes){
+  const val=displayKey(identify(n)),count=seen.get(val)||0
+  seen.set(val,count+1);ids.set(n,JSON.stringify([val,count]))
+ }
+ const storeKey=key+'-display-order'
+ let prefs={}
+ try{prefs=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch{}
+ const saved=prefs[section]||[]
+ const parent=nodes[0].parentNode,anchor=nodes.at(-1).nextSibling
+ function place(){for(const r of nodes)parent.insertBefore(r,anchor)}
+ if(saved.length){
+  const rank=new Map(saved.map((v,i)=>[v,i]))
+  nodes.sort((a,b)=>(rank.get(ids.get(a))??Infinity)-(rank.get(ids.get(b))??Infinity))
+  place()
+ }
+ sortGrip(nodes,(i,j)=>{
+  shiftEntry(nodes,i,j);place()
+  try{
+   const all=JSON.parse(localStorage.getItem(storeKey)||'{}')
+   all[section]=nodes.map(n=>ids.get(n))
+   localStorage.setItem(storeKey,JSON.stringify(all))
+  }catch{alert('Order changed for this view only. Device storage is unavailable.')}
+ })
+}
+function displayGroups(box,section){
+ if(!box.querySelector)return
+ let group=[],idx=0
+ function flush(){
+  if(group.length)viewOrder(group,section+'-'+idx++,r=>r._viewId??r.querySelector('span')?.textContent)
+  group=[]
+ }
+ for(const r of Array.from(box.children)){
+  if(r.tagName==='ARTICLE'&&!r._grip&&!r._handled)group.push(r)
+  else flush()
+ }
+ flush()
+}
+
+function moveRow(r,to){
+ if(refreshMorning()){render(null,true);return}
+ const keys=dailyRows.map(v=>v.key),i=keys.indexOf(r.key)
+ if(i<0||to<0||to>=keys.length||i===to)return
+ keys.splice(i,1);keys.splice(to,0,r.key)
+ plus().dayOrder={day:routine.day,keys}
+ render()
+ const focus=$('list').children[to]
+ focus?.scrollIntoView?.({block:'nearest'})
+}
+function listToday(){
+ const box=$('list');box.replaceChildren()
+ $('quickBook').textContent='Order Book · '+dailyRows.length
+ $('count').textContent=dailyRows.length+' open'
+ if(!dailyRows.length)box.append(el('p','All clear.'))
+ dailyRows.forEach((r,i)=>{
+  const row=el('article'),title=el('span',r.name),t=r.task
+  const meta=[r.kind,t?.origin&&r.kind==='Morning'?weeklyLabel(t):'',t?.run?'Running':'',t?.essential?'Essential':'',t?.high?'High':'',t?.min?t.min+'m':'',t?.due?'Due '+stamp(t.due):'',r.wait].filter(Boolean)
+  title.append(el('em',meta.join(' · ')))
+  const tools=el('div','','orderTools')
+  const top=button('↑',()=>moveRow(r,i-1)),down=button('↓',()=>moveRow(r,i+1))
+  top.disabled=!i;down.disabled=i===dailyRows.length-1
+  top.setAttribute('aria-label','Move '+r.name+' up');down.setAttribute('aria-label','Move '+r.name+' down')
+  const pos=el('select');pos.setAttribute('aria-label','Position of '+r.name)
+  for(let j=0;j<dailyRows.length;j++)pos.add(new Option('#'+(j+1),String(j)))
+  pos.value=String(i);pos.onchange=()=>moveRow(r,Number(pos.value))
+  tools.append(pos,top,down)
+  if(t)tools.append(button('Edit',()=>openForm(t)))
+  const log=r.kind==='Morning'&&r.name==='Log meds'&&!morningRecorded()||r.kind==='Evening'&&r.name==='Log evening meds'&&!eveningLogged()
+  const done=button(log?'Log':'Done',()=>finishRow(r),'gold')
+  done.disabled=!!r.wait;tools.append(done)
+  row.append(title,tools);box.append(row)
+ })
+ const source=dailyRows
+ sortGrip(Array.from(box.children),(i,j)=>{if(source===dailyRows)moveRow(source[i],j)})
+}
+const laundry=['Gather laundry','Do laundry','Move laundry','Fold laundry']
+const week={
+  0:['Sunday',['Gather towels','Replace towels','Wash towels','Move towels','Fold towels','Tidy personal areas']],
+  2:['Tuesday',[...laundry,'Gather trash','Put out bins']],
+  3:['Wednesday',['Put away bins']],
+  5:['Friday',laundry]
+}
+const weeklyKey=key+'-weekly'
+let weekly={}
+try{weekly=JSON.parse(localStorage.getItem(weeklyKey)||'{}')}catch{storage=false}
+const weekdays=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']
+function weekSteps(i){return plus()['weekday'+i]??week[i]?.[1]??[]}
+function schedule(day){
+ const i=new Date(day+'T12:00Z').getUTCDay()
+ return {name:weekdays[i],steps:weekSteps(i)}
+}
+function originalStep(x){
+ return x.weekStep??week[new Date(x.origin+'T12:00Z').getUTCDay()]?.[1][x.slot]??x.task
+}
+function rollWeekly(){
+ const today=routine.day
+ if(weekly.through>=today)return
+ let cursor=weekly.through?dateShift(weekly.through,1):weekly.day||today
+ for(;cursor<=today;cursor=dateShift(cursor,1)){
+  const day=cursor,{steps}=schedule(day)
+  steps.forEach((task,i)=>{
+   if(day===weekly.day&&i<weekly.index)return
+   if(items.some(x=>x.origin===day&&x.slot===i))return
+   let x=items.find(x=>!x.done&&!x.origin&&(!x.available||x.available<=day)&&x.task.trim().toLowerCase()===task.toLowerCase())
+   if(!x){x={task,id:nextId++,min:plus().minutes,used:0};items.push(x)}
+   x.origin=day;x.slot=i;x.weekStep=task
+  })
+ }
+ weekly.through=today
+}
+function weeklyLabel(x){
+ const name=schedule(x.origin).name
+ return (x.origin<routine.day&&!x.done?'Carried over from ':'')+name+' · '+x.origin
+}
+function drawWeekly(){
+ const open=items.filter(x=>x.origin&&!x.done)
+ const past=open.filter(x=>x.origin<routine.day).length
+ $('weekly').hidden=true
+ $('weeklyCount').textContent=(open.length-past)+' today · '+past+' carried over'
+}
+const phases={'Do laundry':'wash','Move laundry':'move','Fold laundry':'fold','Wash towels':'wash','Move towels':'move','Fold towels':'fold'}
+const requireDry=false
+let nextBell=Infinity
+function phase(x){
+ if(!x.origin)return ''
+ const name=originalStep(x)
+ return Object.hasOwn(phases,name)?phases[name]:''
+}
+function sibling(x,kind){return items.find(t=>t.origin===x.origin&&phase(t)===kind&&originalStep(t).endsWith('towels')===originalStep(x).endsWith('towels'))}
+function clockTime(ms){return new Date(ms).toLocaleTimeString([],{timeZone:zones[zone],hour:'numeric',minute:'2-digit'})}
+function holdReason(x){
+ if(x.done)return ''
+ const kind=phase(x)
+ if(kind==='move'){
+  const wash=sibling(x,'wash')
+  if(!wash)return ''
+  if(!wash.done)return 'Waiting for · '+wash.task
+  const readyAt=wash.done+70*60000
+  if(Date.now()<readyAt)return 'Available at '+clockTime(readyAt)
+ }
+ if(requireDry&&kind==='fold'){
+  const move=sibling(x,'move')
+  if(move&&!move.done)return 'Waiting for · '+move.task
+  if(move&&!move.checked)return 'Waiting for dryer check'
+ }
+ return ''
+}
+function reminderTime(at){
+ return localDay(new Date(at))===localDay()?clockTime(at):stamp(at)
+}
+function drawCycles(){
+ const box=$('cycles'),rows=[]
+ nextBell=Infinity
+ for(const move of items.filter(x=>phase(x)==='move')){
+  const wash=sibling(move,'wash'),fold=sibling(move,'fold')
+  if(!move.done&&!wash?.done)continue
+  if(move.done&&(fold?.done||move.checked&&!fold))continue
+  const folding=!!(move.done&&move.checked&&fold)
+  const due=folding?(fold.foldDue||move.checked):move.done?(move.recheck||move.done+60*60000):wash.done+70*60000
+  const ready=Date.now()>=due
+  if(!ready)nextBell=Math.min(nextBell,due)
+  rows.push({move,fold,folding,due,ready})
+ }
+ const state=zone+JSON.stringify(rows.map(({move,fold,folding,due,ready})=>[move.id,move.task,move.done,fold?.task,folding,due,ready,routine.day,fold&&blocker(fold)?.id,fold&&future(fold)]))
+ if(box.rendered===state)return
+ box.rendered=state
+ box.replaceChildren()
+ box.hidden=!rows.length
+ for(const {move,fold,folding,due,ready} of rows.sort((a,b)=>a.due-b.due)){
+  const row=document.createElement('article'),label=document.createElement('span'),sub=document.createElement('em')
+  const title=folding?fold.task:move.done?'Check the dryer':move.task
+  label.textContent=ready?title:title+' at '+reminderTime(due)
+  sub.textContent=weeklyLabel(move)+' · '+(originalStep(move)==='Move towels'?'Towels':'Laundry')
+  label.append(sub);row.append(label)
+  if(move.done&&ready){
+   const controls=document.createElement('div')
+   controls.className='foldActions'
+   function button(text,fn){
+    const b=document.createElement('button')
+    b.textContent=text;b.onclick=fn;controls.append(b);return b
+   }
+   const primary=folding?button('Folded',()=>finishOne(fold)):button(fold?'Dry':'Checked',()=>{move.checked=Date.now();delete move.recheck;if(fold)fold.foldDue=move.checked;render()})
+   primary.className='gold'
+   if(folding)primary.disabled=!!blocker(fold)||future(fold)||pendingMorning(fold)
+   function later(minutes){
+    const at=Date.now()+minutes*60000
+    if(folding)fold.foldDue=at
+    else move.recheck=at
+    render()
+   }
+   button('Remind in 30 min',()=>later(30))
+   button('Delay 1 hour',()=>later(60))
+   row.append(controls)
+  }
+  row._viewId=move.id;box.append(row)
+ }
+ displayGroups(box,'laundry')
+}
+function finishOne(x){
+ if(x.done||x.home||x.waiting||future(x)||blocker(x)||holdReason(x)||pendingMorning(x))return
+ pause(x);x.done=Date.now();render()
+}
+window.addEventListener('storage',event=>{
+ if(event.key===zoneKey||event.key===key||event.key===weeklyKey||event.key===routineKey)location.reload()
+})
+function save(note=''){try{localStorage.setItem(key,JSON.stringify(items));localStorage.setItem(weeklyKey,JSON.stringify(weekly))}catch{storage=false}
+$('msg').textContent=storage?(note||'Saved on this device'):'Storage unavailable. Changes last only while this page stays open.'}
+for(let i=0;i<32;i++)$('waves').innerHTML+='<path stroke="#dcb975" fill="none" d="M0 260 Q150 '+(260-i*7)+' 310 '+(165+i*3)+' T650 '+(i*6-80)+'"/>'
+function category(s){
+ for(const [name,pattern] of [['Shopping',/^(buy|purchase|pick up|get groceries)\b/i],['Contact',/^(call|text|email|message|phone)\b/i],['Admin',/^(renew|pay|file|book|schedule|submit)\b/i],['Home',/^(wash|strip|fold|clean|vacuum|take out|make bed)\b/i]])
+ if(pattern.test(s))return name
+ return 'Task'
+}
+function parseLine(line,now=new Date()){
+ const original=line.trim()
+ let task=original.replace(/[.!]+$/,'').replace(/^(?:please )?(?:remember to|remind me to|i need to)\s+/i,'').trim()
+ let available='',due='',after=''
+ const date=task.match(/\s+(?:(by|before|on)\s+)?(today|tomorrow|sunday|monday|tuesday|wednesday|thursday|friday|saturday)$/i)
+ if(date&&!/\b(?:next|this|until|every|after|from|due)$/i.test(task.slice(0,date.index))){
+ const day=date[2].toLowerCase(),mode=(date[1]||'').toLowerCase()
+ const wd='sunday monday tuesday wednesday thursday friday saturday'.split(' ').indexOf(day)
+ let offset=day==='today'?0:day==='tomorrow'?1:(wd-new Date(localDay(now)+'T12:00Z').getUTCDay()+7)%7
+ if(mode==='before'&&offset===0&&wd>=0)offset=7
+ const d=dateShift(localDay(now),offset-(mode==='before'?1:0))
+ if(mode==='by'||mode==='before')due=d+'T23:59'
+ else available=d
+ task=task.slice(0,date.index).trim()
+ }
+ const link=task.match(/^(.+?)\s+after\s+((?:stripping|washing|folding|cleaning|making|finishing|buying|calling|logging|taking|doing|strip|wash|fold|clean|make|finish|buy|call|log|take|do)\s+.+)$/i)
+ if(link){
+ task=link[1]
+ const verbs={stripping:'Strip',washing:'Wash',folding:'Fold',cleaning:'Clean',making:'Make',finishing:'Finish',buying:'Buy',calling:'Call',logging:'Log',taking:'Take',doing:'Do'}
+ after=link[2].replace(/^\w+/,v=>verbs[v.toLowerCase()]||v)
+ }
+ return {task:task||original,available,due,after}
+}
+function plan(text,now=new Date()){
+ const rows=text.split(/\r?\n/).filter(s=>s.trim()).map(s=>parseLine(s,now))
+ const norm=s=>s.toLowerCase().replace(/\b(the|a|an)\s+/g,'').trim()
+ const extra=[]
+ for(const row of rows){
+ let name=row.after
+ if(!name){
+ const match=row.task.match(/^(.+?)\s+after\s+(.+)$/i)
+ if(match&&[...items,...rows].some(x=>!x.done&&norm(x.task)===norm(match[2]))){row.task=match[1];name=match[2]}
+ }
+ if(!name)continue
+ if(norm(name)===norm(row.task))throw Error('A task cannot wait for itself.')
+ let parent=[...items,...rows,...extra].find(x=>!x.done&&norm(x.task)===norm(name))
+ if(!parent){parent={task:name};extra.push(parent)}
+ row.parent=parent
+ }
+ for(const r of rows){
+ const seen=new Set()
+ for(let p=r;p;p=p.parent){
+ if(seen.has(p))throw Error('Two steps depend on each other. Please change their order.')
+ seen.add(p)
+ }
+ }
+ return [...extra,...rows]
+}
+function previewDump(){
+ try{
+ const rows=plan($('thoughts').value)
+ $('preview').textContent=rows.map(r=>[r.task,category(r.task),r.available&&'On '+r.available,r.due&&'Due '+r.due.replace('T',' '),r.parent&&'Wait for '+r.parent.task].filter(Boolean).join(' · ')).join('\n')
+ $('sendDump').disabled=!rows.length
+ return rows
+ }catch(e){$('preview').textContent=e.message;$('sendDump').disabled=true;return []}
+}
+$('brain').onclick=()=>{$('thoughts').refreshRows?.();previewDump();$('dump').showModal();$('thoughts').focus()}
+$('thoughts').oninput=previewDump
+draftList($('thoughts'),$('thoughts'))
+$('cancelDump').onclick=()=>$('dump').close()
+$('sendDump').onclick=()=>{
+ const rows=previewDump()
+ if(!rows.length)return
+ for(const r of rows)r.id=nextId++
+ for(const r of rows)items.push({id:r.id,task:r.task,used:0,min:plus().minutes,available:r.available||'',due:r.due||'',wait:r.parent?.id||null,quick:true})
+ $('dump').close();$('thoughts').value=''
+ render(rows.length+' added to Order book')
+}
+function future(x){return x.available&&x.available>localDay()}
+let lastDay=localDay()
+
+function rank(t){let left=t.due?zoneParse(t.due)-Date.now()-t.min*60000:Infinity
+return left<=0?0:left<=3600000?1:t.high?2:3}
+function queue(){return items.filter(t=>!t.done).sort((a,b)=>Number(!!b.run)-Number(!!a.run)||rank(a)-rank(b)||(zoneParse(a.due)||Infinity)-(zoneParse(b.due)||Infinity)||(a.origin&&b.origin?a.origin.localeCompare(b.origin)||a.slot-b.slot:a.origin?-1:b.origin?1:a.min-b.min))}
+function pause(t){if(t?.run){t.used+=Date.now()-t.run;t.run=0}}
+const desk=$('desk'),content=$('content')
+let alarmAt=Infinity
+function plus(){
+ return weekly.tools??={inbox:[],trips:[],repeat:[],appointments:[],meds:{next:'Morning',count:null,log:[]},minutes:15}
+}
+function el(tag,text,cls){
+ const n=document.createElement(tag)
+ if(text!=null)n.textContent=text
+ if(cls)n.className=cls
+ return n
+}
+function button(text,fn,cls){
+ const b=el('button',text,cls);b.type='button';b.onclick=fn;return b
+}
+function page(title,home=false){
+ parkPanels();desk.className=title==="THERE"?"fullApp":"";
+ if(!desk.open)desk.showModal()
+ $('deskTitle').textContent=title
+ content.replaceChildren()
+ $('backDesk').onclick=()=>office>=0?openOffice(office):toolsMenu()
+ $('backDesk').hidden=home; $('backDesk').textContent=office>=0?'‹ '+offices[office][0]:'Departments'
+ desk.scrollTop=0
+ if(content.querySelector)queueMicrotask(()=>{if($('deskTitle').textContent===title)displayGroups(content,'page:'+title)})
+}
+function say(text){content.append(el('p',text))}
+function line(box,text,...buttons){
+ const r=el('article');r.append(el('span',text),...buttons);box.append(r);return r
+}
+function field(name,value='',type='text'){
+ const l=el('label',name),n=el(type==='area'?'textarea':'input')
+ if(type==='area')n.rows=4;else n.type=type
+ n.value=value??'';l.append(n);content.append(l)
+ if(type==='area'&&/per line/i.test(name))draftList(n,l)
+ return n
+}
+function go(text,fn){const b=button(text,fn,'wide gold');content.append(b);return b}
+function commit(next){
+ render()
+ if(typeof next==='function')next()
+ else if(desk.open)desk.close()
+}
+const journalKey=key+'-history-v1'
+let journal=[],baseline,replaying=false,historyWarning='',automatic=false
+try{
+ const saved=JSON.parse(localStorage.getItem(journalKey)||'null')
+ if(Array.isArray(saved?.entries)){
+ journal=saved.entries.slice(-50)
+ nextId=Math.max(nextId,saved.nextId||1)
+ }
+}catch{historyWarning='Saved history could not be read.'}
+function persistHistory(){
+ try{localStorage.setItem(journalKey,JSON.stringify({entries:journal,nextId}));historyWarning=''}
+ catch{historyWarning='History is in memory only. Check browser storage.'}
+}
+const duplicate=x=>JSON.parse(JSON.stringify(x))
+function same(a,b){
+ if(a===b)return true
+ if(!a||!b||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false
+ const keys=Object.keys(a)
+ return keys.length===Object.keys(b).length&&keys.every(k=>Object.hasOwn(b,k)&&same(a[k],b[k]))
+}
+function group(rows){
+ const result={}
+ for(const r of rows){
+  if(!r.hid)r.hid=crypto.randomUUID()
+  result[r.hid]=r
+ }
+ return result
+}
+function readState(){
+ const p=plus(),{trips,repeat,appointments,meds,inbox,...settings}=p
+ const counts={}
+ for(const note of inbox){const k=':'+note;counts[k]=(counts[k]||0)+1}
+ return duplicate({
+  tasks:Object.fromEntries(items.map(t=>[t.id,t])),
+  trips:group(trips),repeat:group(repeat),appointments:group(appointments),doses:group(meds.log),
+  stock:{count:meds.count},inbox:counts,settings,
+  morning:{index:routine.index,checkedToday:routine.checkedToday||[],time:routine.time,steps:routine.steps,nextSteps:routine.nextSteps||null}
+ })
+}
+function describeChange(changes){
+ const labels={trips:'checklist',repeat:'recurring task',appointments:'appointment',doses:'medication entry',stock:'pill count',inbox:'inbox',settings:'settings',morning:'morning routine',tasks:'task'}
+ const c=changes.find(c=>c.g==='doses')||changes[0],{g,id,field,from,to}=c
+ const obj=to||from
+ const name=field?c.name:obj?.task||obj?.name||obj?.period
+ let verb=!field?(from===undefined?'Added':to===undefined?'Removed':'Updated'):'Updated'
+ if(field==='done')verb=to?'Completed':'Reopened'
+ if(field==='run')verb=to?'Started':'Paused'
+ if(g==='morning'&&id==='index')verb=to>from?'Advanced':'Reopened'
+ if(field==='note')verb='Bookmarked'
+ if(field==='checked'&&g==='trips')verb=(typeof to==='boolean'?to:to.length>from.length)?'Checked':'Unchecked'
+ if(field==='foldDue'||field==='recheck')verb='Changed reminder for'
+ if(field==='waiting')verb=to?'Put on hold':'Released'
+ if(field==='home')verb=to?'Held until home':'Released'
+ if(g==='settings'&&id==='minutes')verb='Changed default minutes in'
+ if(g==='stock')verb='Updated'
+ if(g==='inbox')verb=(to||0)>(from||0)?'Added to':'Removed from'
+ if(g==='settings'&&id==='purpose')verb=to?'Pinned':'Cleared'
+ const detail=g==='settings'&&id==='dayOrder'?'Order Book · today':g==='settings'&&['decisions','parking','projects','loops','messages','guard','intent','stockList','autopilot','reset','shutdown','capacity'].includes(id)?({stockList:'Inventory',intent:'Rabbit Hole Rescue',guard:'Hyperfocus Guard',reset:'Emergency Reset',capacity:'Energy Budget',messages:'Future Me'}[id]||id):g==='inbox'?id.slice(1):g==='morning'&&id==='index'?routine.steps[Math.min(from,to)]:name
+ const extra=changes.filter(d=>d.g===g&&d.id!==id).map(d=>d.id)
+ return verb+' '+labels[g]+(detail?' · '+detail:'')+(extra.length?' + '+new Set(extra).size:'')
+}
+function changesBetween(a,b){
+ const diff=[]
+ for(const g of Object.keys(b)){
+  for(const id of new Set([...Object.keys(a[g]),...Object.keys(b[g])])){
+   const x=a[g][id],y=b[g][id]
+   if(same(x,y))continue
+   if(!x||!y||['inbox','settings','morning','stock'].includes(g)){
+    diff.push({g,id,from:x,to:y});continue
+   }
+   for(const field of new Set([...Object.keys(x),...Object.keys(y)])){
+    if(g==='trips'&&field==='checked'&&same(x.list,y.list)&&!same(x[field],y[field])){
+     for(const n of new Set([...x.checked,...y.checked]))if(x.checked.includes(n)!==y.checked.includes(n))
+      diff.push({g,id,field,n,label:y.list[n],name:y.name+' · '+y.list[n],from:x.checked.includes(n),to:y.checked.includes(n)})
+     continue
+    }
+    if(!same(x[field],y[field]))diff.push({g,id,field,from:x[field],to:y[field],name:y.task||y.name||y.period})
+   }
+  }
+ }
+ return diff
+}
+function checkpoint(){
+ const state=readState()
+ if(baseline&&!replaying&&!automatic){
+  const changes=changesBetween(baseline,state)
+  if(changes.length){
+   journal.push({at:Date.now(),day:routine.day,title:describeChange(changes),changes,undone:false})
+   journal=journal.slice(-50)
+  }
+ }
+ baseline=state
+ persistHistory()
+ $('undoBtn').textContent='Undo'
+ $('undoBtn').disabled=!journal.length
+}
+function applyChange(entry){
+ const undo=!entry.undone,s=readState()
+ const med=entry.changes.some(c=>['stock','doses'].includes(c.g))
+ const conflict='A later change overlaps this one. Undo that change first. Nothing was changed.'
+ const oldDay=entry.day!==routine.day
+ if(journal.slice(journal.indexOf(entry)+1).some(later=>!later.undone&&later.changes.some(d=>entry.changes.some(c=>
+    c.g===d.g&&c.id===d.id&&c.field===d.field&&c.n===d.n&&c.g!=='stock'&&c.g!=='inbox'&&!(c.g==='morning'&&later.day!==entry.day&&c.id==='index')
+ ))))return conflict
+ const linkedDose=entry.changes.some(c=>c.g==='doses')
+ const laterRefill=journal.slice(journal.indexOf(entry)+1).some(e=>!e.undone&&e.changes.some(c=>c.g==='stock')&&!e.changes.some(c=>c.g==='doses'))
+ for(const c of entry.changes){
+  const {g,id,field}=c
+  const before=undo?c.to:c.from,after=undo?c.from:c.to
+  if(g==='morning'&&['index','checkedToday'].includes(id)&&oldDay){
+   if(entry.changes.length===1)return 'This morning routine has reset. Today’s progress was left alone.'
+   continue
+  }
+  const row=s[g][id]
+  if(field&&!row)return conflict
+  const target=field?row:s[g],k=field||id
+  if(g==='stock'&&!linkedDose&&journal.slice(journal.indexOf(entry)+1).some(e=>!e.undone&&e.changes.some(d=>d.g==='stock')))return conflict
+  if(g==='stock'&&linkedDose){
+   if(!laterRefill&&typeof target[k]==='number')target[k]+=after-before
+   continue
+  }
+  if(g==='inbox'){
+   const n=(target[k]||0)+(after||0)-(before||0)
+   if(n<0)return conflict
+   if(n)target[k]=n;else delete target[k]
+   continue
+  }
+  if(g==='trips'&&c.n!==undefined){
+   if(row.list[c.n]!==c.label||row.checked.includes(c.n)!==before)return conflict
+   row.checked=after?[...row.checked,c.n]:row.checked.filter(v=>v!==c.n)
+   continue
+  }
+  if(!same(target[k],before))return conflict
+  if(after===undefined)delete target[k];else target[k]=duplicate(after)
+ }
+ if(s.morning.index>s.morning.steps.length||!same(routine.steps.slice(0,Math.min(routine.index,s.morning.index)),s.morning.steps.slice(0,Math.min(routine.index,s.morning.index))))return 'This would change completed steps. Edit the routine instead.'
+ const projected=Object.values(s.tasks)
+ if(projected.filter(t=>t.run&&!t.done).length>1)return 'Pause the running task first.'
+ for(const t of projected){
+  const seen=new Set([t.id])
+  for(let id=t.wait;id;id=s.tasks[id].wait){
+   if(!s.tasks[id]||seen.has(id))return 'Another task depends on this change. Review its Wait for setting first.'
+   seen.add(id)
+  }
+ }
+ if(med&&!confirm((undo?'Undo':'Redo')+' this medication change?\n'+entry.title+'\nPill count after change: '+(s.stock.count??'not set')+'\nOnly the record will change.'))return 'Canceled.'
+ const p=plus(),m=p.meds
+ items=projected
+ for(const k of ['trips','repeat','appointments'])p[k]=Object.values(s[k])
+ p.inbox=Object.entries(s.inbox).flatMap(([k,n])=>Array(n).fill(k.slice(1)))
+ for(const k of Object.keys(baseline.settings))delete p[k]
+ Object.assign(p,s.settings)
+ m.count=s.stock.count;m.log=Object.values(s.doses).sort((a,b)=>a.at-b.at)
+ if(med)m.next=m.log.at(-1)?.period==='Morning'?'Evening':'Morning'
+ Object.assign(routine,s.morning)
+ entry.undone=undo
+ replaying=true
+ try{persistRoutine();render()}finally{replaying=false}
+ return undo?'Undone.':'Redone.'
+}
+function historyPage(note=''){
+ page('Undo history')
+ say('Last 50 manual changes in this browser. Restoring a cloud copy clears this history. '+historyWarning)
+ if(note)say(note)
+ for(const entry of [...journal].reverse()){
+  const action=entry.undone?'Redo':'Undo'
+  const row=line(content,entry.title+'\n'+stamp(entry.at),button(action,()=>historyPage(applyChange(entry)),entry.undone?'gold':''))
+  row._viewId=entry.at
+  if(entry.undone)row.className='reversed'
+ }
+}
+$('undoBtn').onclick=()=>historyPage()
+$('exitDesk').onclick=()=>desk.close()
+let office=-1
+function depart(i){
+ office=i
+ const [name,links]=offices[i]
+ page(name,true)
+ const menu=el('div');menu.id='deptMenu';content.append(menu)
+ for(const [text,run] of links)menu.append(button(text,()=>run()))
+}
+function toolsMenu(){desk.close();$('departments').scrollIntoView({block:'center'})}
+function cabinet(title,id){
+ page(title)
+ content.append($(id))
+}
+function book(){
+ page('Order Book')
+ say('Drag ⠿, use ↑ ↓ or choose a position. Resets at '+routine.time+'. Waiting tasks are skipped. Rebalance restores automatic order.')
+ content.append($('ledger'))
+ content.append(button('Capture a task',()=>openForm(),'wide'))
+}
+function admin(){
+ depart(6)
+ say($('cloudOpen').textContent+'\n'+$('pushOpen').textContent)
+}
+function openOffice(i){return i===6?admin():depart(i)}
+const offices=[
+ ['Executive Office',[['CEO briefing',briefing],['Upcoming commitments',upcoming],['Tomorrow preview',tomorrow],['Future Me',futureMe],['Decision Vault',()=>register('decisions')]]],
+ ['Operations',[['Order Book',book],['Capture a task',()=>openForm()],['Routines',routinesPage],['Recurring tasks',repeats],['Laundry timers',washPage],['Appointments & departure planning',appointments],['Leaving home',trips],['Returning home',homePage],['Autopilot',()=>sequences('autopilot')],['Shutdown Protocol',()=>sequences('shutdown')]]],
+ ['Risk Management',[['Medication log',medPage],['Essential tasks & Minimum Mode',minimum],['Damage Control',damage],['Emergency Reset',()=>sequences('reset')],['Hyperfocus Guard',guard],['Persistent reminders',remindersPage]]],
+ ['Asset Management',[['THERE',therePage],['Household inventory',inventory],['Shopping list',shopping],['Prescription inventory',medPage]]],
+ ['Research & Development',[['Brain Dump',()=>$('brain').click()],['Inbox',inbox],['Parking Lot',()=>register('parking')],['Project ideas',()=>register('projects')],['Task breakdown',()=>stuck(null)]]],
+ ['Intelligence',[['Energy Budget',energy],['Rabbit Hole Rescue',rescue],['Where was I?',resumePage],['Why am I here?',purpose],['Waiting on',waitingPage],['Open Loops',()=>register('loops')],['Last time',lastTime],['Execution history',()=>cabinet('Execution history','executions')]]],
+ ['Administration',[['Settings',settings],['Cloud backups',()=>$('cloudOpen').click()],['Phone reminders',()=>$('pushOpen').click()],['Undo & Redo history',()=>historyPage()]]]
+]
+const symbols=['M2 8L12 2L22 8ZM4 20H20M2 23H22M6 11V17M12 11V17M18 11V17','M3 4H9V10H3ZM15 4H21V10H15ZM3 15H9V21H3ZM15 15H21V21H15Z','M12 2L21 6V12Q20 19 12 22Q4 19 3 12V6ZM8 12L11 15L16 9','M2 7L12 2L22 7L12 12ZM2 12L12 17L22 12M2 17L12 22L22 17','M8 2H16M10 2V9L3 20Q3 22 5 22H19Q21 22 21 20L14 9V2M7 14H17','M2 21H22M5 17V12M11 17V8M17 17V4M3 8L10 3L14 5L21 1','M3 6H9M13 6H21M3 17H14M18 17H21M9 3H13V9H9ZM14 14H18V20H14Z']
+offices.forEach(([name],i)=>{
+ const b=button('',()=>openOffice(i))
+ b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="'+symbols[i]+'"/></svg>'
+ b.append(el('span',name));$('departments').append(b)
+})
+$('brief').onclick=()=>{office=0;briefing()}
+$('quickBook').onclick=()=>{office=1;book()}
+$('adminStatus').onclick=admin
+$('backDesk').onclick=()=>office>=0?openOffice(office):toolsMenu()
+$('medBtn').onclick=()=>{
+ const b=$('medBtn')
+ record(plus().meds.next,Date.now(),null,true)
+ b.classList.add('flash')
+ setTimeout(()=>b.classList.remove('flash'),300)
+}
+function parkPanels(){
+ for(const id of ['ledger','executions']){
+ const panel=$(id)
+ if(panel&&panel.parentNode===content)$('storageRoom').append(panel)
+ }
+}
+function startTask(t){
+ if(unavailable(t))return alert('This task is waiting. See the Order Book.')
+ pause(current);t.run=Date.now();commit()
+}
+function summaryTask(x){
+ line(content,x.task+' · '+x.min+' min'+(x.due?'\nDue '+stamp(x.due):''),button('Edit',()=>openForm(x)),button('Start',()=>startTask(x)))
+}
+function briefing(){
+ page('CEO briefing')
+ const open=dailyRows,ready=open.filter(t=>!t.wait),today=events().filter(e=>localDay(new Date(e.at))===localDay())
+ say(new Date().toLocaleDateString(undefined,{timeZone:zones[zone],weekday:'long',month:'long',day:'numeric'}))
+ say(ready.length+' ready · '+(open.length-ready.length)+' waiting\n'+ready.reduce((s,t)=>s+(t.task?.min||0),0)+' minutes of ready work\n'+(plus().loops||[]).length+' open loops · '+open.filter(t=>t.task?.waiting).length+' waiting on others')
+ if(activeStep)line(content,activeStep.name,button('Order Book',book));else if(current)summaryTask(current)
+ for(const e of today)line(content,clockTime(e.at)+' · '+e.name)
+ go('Review deadlines',damage)
+}
+const nightDefaults=['Review tomorrow','Take evening meds','Log evening meds','Shower','Wash face','Take water to bedroom','Take tummy meds in bed']
+let eveningVisible=false
+function nightOpen(){return wall().slice(11,16)>='16:00'||dayKey(routine.time)!==localDay()}
+function nightPlan(){
+ const p=plus(),day=dayKey(routine.time)
+ const state=p.eveningDay?.day===day?p.eveningDay:{day,extra:[],done:[]}
+ const steps=p.eveningSteps||nightDefaults
+ const all=ordered([...steps,...state.extra],x=>'e:'+x)
+ return {state,steps,all,next:all.find(s=>!state.done.includes(s))}
+}
+function eveningLogged(){
+ return plus().meds.log.some(x=>x.period==='Evening'&&dayKey(routine.time,new Date(x.at))===dayKey(routine.time))
+}
+function nightDone(step){
+ const {state}=nightPlan()
+ if(!nightOpen()||!step||state.done.includes(step)||!nightPlan().all.includes(step))return
+ state.done.push(step);plus().eveningDay=state
+}
+function drawEvening(){
+ eveningVisible=nightOpen()
+ $('evening').hidden=!eveningVisible
+ if(!eveningVisible)return
+ const {all,next,state}=nightPlan()
+ $('nightCount').textContent=all.filter(x=>state.done.includes(x)).length+' / '+all.length
+ $('nightTitle').textContent=next||'Evening complete'
+ const b=$('nightAdvance'),log=next==='Log evening meds'
+ b.hidden=!next
+ b.textContent=log?(eveningLogged()?'Already logged · done':'Open log'):'Complete step'
+ b.onclick=()=>{
+  if(log&&!eveningLogged()){medPage();return}
+  nightDone(next);render()
+ }
+ $('nightReview').hidden=next!=='Review tomorrow'
+}
+function nightPage(){
+ page('Evening routine')
+ routineBack('Routines',routinesPage)
+ say('Daily at 4 PM · Drag for today · Resets at '+routine.time)
+ const {all,state}=nightPlan()
+ for(const x of all)line(content,(state.done.includes(x)?'✓ ':'')+x+(state.extra.includes(x)?' · Today only':''))
+ const todo=all.filter(x=>!state.done.includes(x))
+ const rendered=articleRows()
+ if(rendered.length){
+  rendered.forEach((r,i)=>{if(state.done.includes(all[i]))r._handled=true})
+  const open=rendered.filter(r=>!r._handled)
+  open.forEach(r=>content.append(r))
+  todayGroup(todo.map(x=>'e:'+x),nightPage)
+ }
+ go('Add for today',nightAdd)
+ go('Edit routine',nightEdit)
+}
+function nightAdd(){
+ page('Add for today')
+ routineBack('Evening',nightPage)
+ const box=field('Tonight only')
+ go('Add step',()=>{
+  const x=box.value.trim(),{state,all}=nightPlan()
+  if(!x||all.some(s=>s.toLowerCase()===x.toLowerCase()))return alert('Enter a new step.')
+  state.extra.push(x);plus().eveningDay=state;commit()
+ })
+}
+function nightEdit(){
+ page('Edit evening routine')
+ routineBack('Evening',nightPage)
+ say('Repeats daily at 4 PM. Keep “Log evening meds” to link it to M/E. Renamed steps start unchecked.')
+ const box=field('One step per line',nightPlan().steps.join('\n'),'area')
+ box.rows=9
+ go('Save routine',()=>{
+  const steps=lines(box),{state}=nightPlan(),all=[...steps,...state.extra]
+  if(!steps.length||new Set(all.map(s=>s.toLowerCase())).size!==all.length)return alert('Keep at least one daily step and use different names for each step.')
+  plus().eveningSteps=steps
+  state.done=state.done.filter(s=>all.includes(s))
+  plus().eveningDay=state
+  commit(nightPage)
+ })
+}
+$('nightReview').onclick=()=>tomorrow()
+$('nightAdd').onclick=nightAdd
+$('nightEdit').onclick=nightEdit
+
+function routinesPage(){
+ page('Routines')
+ const menu=el('div');menu.id='deptMenu';content.append(menu)
+ menu.append(button('Morning',morningPage),button('Evening',nightPage),button('Weekly',weeklyPage))
+}
+function routineBack(label,run){
+ $('backDesk').textContent='‹ '+label
+ $('backDesk').onclick=run
+}
+function morningPage(){
+ page('Morning routine')
+ routineBack('Routines',routinesPage)
+ say('Drag for today · Daily at '+routine.time+' · '+(routine.steps.length-mornings().length)+' of '+routine.steps.length+' complete')
+ go('Edit daily routine',editDaily)
+ if(routine.nextSteps)say('After the next reset · '+routine.nextSteps.join(' → '))
+ routine.steps.forEach((t,i)=>{if(morningDone(i))line(content,'✓ '+t)._handled=true})
+ const todo=mornings()
+ for(const i of todo)line(content,(routine.steps[i]===firstMorning()?'→ ':'')+routine.steps[i])
+ todayGroup(todo.map(i=>'m:'+routine.steps[i]),morningPage)
+}
+function weeklyPage(){
+ page('Weekly routines')
+ routineBack('Routines',routinesPage)
+ weekdays.forEach((day,i)=>line(content,day+'\n'+(weekSteps(i).join('\n')||'No steps'),button('Edit',()=>editWeek(i))))
+ go('Open Order Book',book)
+}
+function editWeek(i){
+ page(weekdays[i]+' routine')
+ routineBack('Weekly',weeklyPage)
+ say('Changes start next '+weekdays[i]+'. Tasks already in the Order Book stay as they are.')
+ say('Keep the original wash, move and fold names for timers.')
+ const box=field('One step per line · clear all to skip this day',weekSteps(i).join('\n'),'area')
+ box.rows=9
+ go('Save '+weekdays[i],()=>{
+  const list=lines(box)
+  if(new Set(list.map(v=>v.toLowerCase())).size!==list.length)return alert('Give each step a different name.')
+  plus()['weekday'+i]=list
+  commit(weeklyPage)
+ })
+ content.append(button('Cancel',weeklyPage,'wide'))
+}
+function editDaily(){
+ page('Edit daily routine')
+ routineBack('Morning',morningPage)
+ say('Add, rename, move or remove lines. Keep “Log meds” spelled as shown to link it to M/E.')
+ const input=field('One step per line',(routine.nextSteps||routine.steps).join('\n'),'area')
+ input.rows=10
+ const info=el('p','')
+ content.append(info)
+ const read=()=>input.value.split(/\n/).map(x=>x.trim()).filter(Boolean).map(x=>['Take meds','Log meds'].find(y=>y.toLowerCase()===x.toLowerCase())||x)
+ const defer=steps=>!same(steps.slice(0,routine.index),routine.steps.slice(0,routine.index))
+ const save=go('Save routine',()=>{
+  if(refreshMorning()){render(null,true);return editDaily()}
+  const steps=read()
+  if(!steps.length)return alert('Keep at least one step.')
+  if(new Set(steps.map(x=>x.toLowerCase())).size!==steps.length)return alert('Give each step a different name.')
+  if(defer(steps))routine.nextSteps=steps
+  else {routine.steps=steps;routine.nextSteps=null}
+  persistRoutine();commit(morningPage)
+ })
+ input.oninput=()=>{
+  const later=defer(read())
+  info.textContent=later?'You changed a completed step. Today stays as it is.':'Changes apply now. Completed steps stay checked.'
+  save.textContent=later?'Save for next reset':'Save routine'
+ }
+ input.oninput()
+ content.append(button('Cancel',morningPage,'wide'))
+}
+function washPage(){
+ page('Laundry timers')
+ say('Wash · 70 minutes\nDryer check · 60 minutes\nRemind · 30 minutes   /   Delay · 1 hour')
+ if(!$('cycles').hidden)say($('cycles').innerText)
+ for(const x of queue().filter(t=>phase(t)))summaryTask(x)
+}
+function remindersPage(){
+ page('Persistent reminders')
+ go('Create a reminder',futureMe)
+ for(const e of events())line(content,e.name+'\n'+stamp(e.at),button('Edit',()=>e.t.id?openForm(e.t):appointments()))
+ content.append(button('Phone reminders',()=>$('pushOpen').click(),'wide'))
+}
+function therePage(){
+ page('THERE')
+ const frame=el('iframe')
+ frame.title='THERE · Item locations'
+ frame.style.cssText='display:block;width:100%;border:0;height:65dvh;background:#061120;border-radius:10px'
+ frame.allow="camera 'self'"
+ frame.src='https://kitkemble-hub.github.io/THERE/'
+ content.append(frame)
+ const a=el('a','Open THERE separately','wide gold');a.href=frame.src;a.target='_blank';a.rel='noopener';content.append(a)
+}
+function futureMe(){
+ page('Future Me')
+ const note=field('Message','','area'),when=field('Show at','','datetime-local')
+ const places=el('select')
+ places.add(new Option('Use the time above',''))
+ places.add(new Option('When I open Returning home','home'))
+ for(const dest of plus().trips)places.add(new Option('When I open '+dest.name,dest.hid))
+ content.append(el('label','Or show on a checklist'),places)
+ go('Schedule message',()=>{
+  if(!note.value.trim()||(!places.value&&!(zoneParse(when.value)>Date.now())))return alert('Enter a message and a future time or checklist.')
+  const p=plus();(p.messages??=[]).push({hid:crypto.randomUUID(),name:note.value.trim(),at:places.value?'':when.value,place:places.value,where:places.value?places.options[places.selectedIndex].text:''})
+  commit(futureMe)
+ })
+ say('Timed notes use discreet phone alerts. Place notes appear when you open the matching checklist. No GPS tracking.')
+ for(const x of plus().messages||[])line(content,x.name+'\n'+(x.where||stamp(x.at)),button('Remove',()=>{plus().messages=plus().messages.filter(v=>v!==x);commit(futureMe)}))
+}
+const registerNames={parking:['Parking Lot','Idea to revisit'],projects:['Project ideas','Project'],decisions:['Decision Vault','Decision'],loops:['Open Loops','Unresolved matter']}
+function register(k){
+ const [title,prompt]=registerNames[k]
+ page(title)
+ const n=field(prompt),detail=field(k==='decisions'?'Why I decided this':'Notes or next step','','area')
+ go('Save',()=>{
+ if(!n.value.trim())return
+ const p=plus();(p[k]??=[]).unshift({name:n.value.trim(),note:detail.value.trim(),created:localDay()})
+ commit(()=>register(k))})
+ const p=plus()
+ for(const x of p[k]||[]){
+ const remove=()=>{p[k]=p[k].filter(a=>a!==x);commit(()=>register(k))}
+ const actions=[button(k==='loops'?'Resolve':'Remove',remove)]
+ if(k!=='decisions')actions.unshift(button(k==='parking'?'Make project':'Make task',()=>{
+ if(k==='parking')(p.projects??=[]).push(x)
+ else newTask(x.name,{action:x.note})
+ remove()}))
+ line(content,[x.name,x.note,x.created].filter(Boolean).join('\n'),...actions)
+ }
+ listGroup(p[k]||[],()=>register(k))
+}
+function inventory(){
+ page('Household inventory')
+ const n=field('Item'),qty=field('On hand','','number'),limit=field('Restock at','','number')
+ go('Add item',()=>{
+ if(!n.value.trim()||[qty,limit].some(v=>!v.value||!Number.isInteger(+v.value)||+v.value<0))return alert('Enter an item and two nonnegative whole numbers.')
+ const p=plus();(p.stockList??=[]).push({name:n.value.trim(),qty:+qty.value,limit:+limit.value})
+ commit(inventory)})
+ for(const x of plus().stockList||[]){
+ const change=step=>{x.qty=Math.max(0,x.qty+step);commit(inventory)}
+ const a=[button('−',()=>change(-1)),button('+',()=>change(1))]
+ const task='Buy '+x.name
+ if(x.qty<=x.limit&&!queue().some(t=>t.task.toLowerCase()===task.toLowerCase()))a.push(button('Add to list',()=>{newTask(task,{quick:true});commit(inventory)}))
+ a.push(button('Remove',()=>{plus().stockList=plus().stockList.filter(v=>v!==x);commit(inventory)}))
+ line(content,x.name+' · '+x.qty+(x.qty<=x.limit?' · Restock':''),...a)
+ }
+ listGroup(plus().stockList||[],inventory)
+}
+const workflows={autopilot:['Autopilot',[]],shutdown:['Shutdown Protocol',['Review tomorrow’s commitments','Set out what you need','Capture any unfinished thoughts']],reset:['Emergency Reset',['Pause and check what needs attention now','Choose one essential task','Take its first small step']]}
+function sequences(k){
+ const [title,defaults]=workflows[k],p=plus()
+ page(title)
+ const seq=p[k]
+ if(seq&&seq.i<seq.steps.length){
+ say((seq.i+1)+' / '+seq.steps.length+' · '+seq.steps[seqPending(k)[0]])
+ go('Complete step',()=>advanceSeq(k,true))
+ }
+ const steps=field('One action per line',(seq?.steps||defaults).join('\n'),'area')
+ go(seq&&seq.i<seq.steps.length?'Restart with these steps':'Start sequence',()=>{
+ if(!lines(steps).length)return
+ p[k]={steps:lines(steps),i:0};commit()
+ })
+ if(seq&&seq.i<seq.steps.length)content.append(button('Stop sequence',()=>{seq.i=seq.steps.length;commit()},'wide'))
+ if(k==='reset')content.append(button('Essential tasks',minimum,'wide'))
+ if(k==='shutdown')content.append(button('Tomorrow preview',tomorrow,'wide'))
+}
+function advanceSeq(k,stay,i=seqPending(k)[0]){
+ const s=plus()[k]
+ if(s&&i!==undefined){
+  const done=new Set(s.checked||[]);done.add(i)
+  while(done.delete(s.i))s.i++
+  s.checked=[...done]
+ }
+ if(stay)commit(()=>sequences(k));else render()
+}
+function damage(){
+ page('Damage Control')
+ const risks=queue().filter(t=>t.essential||t.high||t.due||t.origin<routine.day)
+ if(!risks.length)say('No essential, high-priority, dated or carried-over tasks.')
+ for(const x of risks){
+ const tags=[x.essential?'Essential':'',x.high?'High priority':'',x.due&&zoneParse(x.due)<Date.now()?'Overdue':'',x.origin<routine.day?'Carried over':'',unavailable(x)?'Waiting':''].filter(Boolean)
+ summaryTask(x)
+ if(tags.length)content.children[content.children.length-1].append(el('small',tags.join(' · ')))
+ }
+}
+function energy(){
+ page('Energy Budget')
+ say('Choose the most minutes you have energy for right now. This filters suggestions here only.')
+ const n=field('Minutes available',plus().capacity,'number')
+ go('Find tasks',()=>{if(+n.value>0){plus().capacity=+n.value;commit(energy)}})
+ if(plus().capacity){
+ const fits=queue().filter(x=>!unavailable(x)&&x.min<=plus().capacity)
+ if(!fits.length)say('No ready tasks fit.')
+ for(const x of fits)summaryTask(x)
+ }
+}
+function rescue(){
+ page('Rabbit Hole Rescue')
+ const p=plus()
+ if(p.intent){
+ say('Original intention\n'+p.intent.text)
+ const t=items.find(x=>x.id===p.intent.taskId&&!x.done)
+ if(t)go('Resume '+t.task,()=>{if(!unavailable(t)){delete p.intent;startTask(t)}else alert('This task is waiting.')})
+ content.append(button('Clear intention',()=>{delete p.intent;commit()},'wide'))
+ }
+ const n=field('What did you set out to do?',current?.task||''),after=field('Bring me back in minutes','','number')
+ go('Set return reminder',()=>{
+ if(!n.value.trim()||!(+after.value>0))return alert('Enter an intention and a delay.')
+ p.intent={hid:crypto.randomUUID(),text:n.value.trim(),taskId:current?.id,at:Date.now()+60000*+after.value};commit()})
+}
+function guard(){
+ page('Hyperfocus Guard')
+ const p=plus()
+ if(p.guard){
+ say('Next check · '+reminderTime(p.guard.at))
+ content.append(button('Stop checks',()=>{delete p.guard;commit()},'wide'))
+ }
+ const n=field('Minutes between check-ins',p.guard?.minutes,'number')
+ go('Start checks',()=>{
+ if(!Number.isInteger(+n.value)||+n.value<=0)return alert('Enter minutes.')
+ p.guard={hid:crypto.randomUUID(),minutes:+n.value,at:Date.now()+60000*+n.value};commit()})
+ say('Choose Continue at each check to schedule the next one. An unanswered check stays visible.')
+}
+function officeEvents(out){
+ const p=plus()
+ for(const t of p.messages||[])if(!t.place)out.push({t,at:zoneParse(t.at),name:'Future Me · '+t.name,k:'message'})
+ if(p.intent)out.push({t:p.intent,at:p.intent.at,name:'Return to · '+p.intent.text,k:'intent'})
+ if(p.guard)out.push({t:p.guard,at:p.guard.at,name:'Still working on what you intended?',k:'guard'})
+}
+function drawDashboard(){
+ drawEvening()
+ const p=plus(),m=p.meds
+ $('medBtn').textContent=m.next[0]
+ $('medBtn').setAttribute('aria-label','Log '+m.next+' medication')
+ listToday()
+ $('morning').hidden=routine.index>=routine.steps.length
+ if(['Take meds','Log meds'].includes(firstMorning())){
+ $('nextStep').textContent='Personal routine · '+(routine.steps.indexOf(firstMorning())+1)
+ if(firstMorning()==='Log meds')$('advance').textContent=morningRecorded()?'Complete step':'Review'
+}
+ const seq=$('sequence'),appt=$('nextAppointment')
+ seq.replaceChildren();appt.replaceChildren()
+ for(const [k,[name]] of Object.entries(workflows)){
+ const w=p[k]
+ if(w&&w.i<w.steps.length)line(seq,name+' · '+(w.i+1)+'/'+w.steps.length+'\n'+w.steps[seqPending(k)[0]],button('Done',()=>advanceSeq(k,false)))
+ }
+ const next=p.appointments.filter(x=>zoneParse(x.at)>Date.now()).sort((a,b)=>zoneParse(a.at)-zoneParse(b.at))[0]
+ if(next)line(appt,'Next appointment · '+reminderTime(zoneParse(next.at))+'\n'+next.name,button('View',appointments))
+ if((p.stockList||[]).some(x=>x.qty<=x.limit&&!queue().some(t=>t.task.toLowerCase()===('Buy '+x.name).toLowerCase())))line(seq,'Household inventory · Restock needed',button('Review',inventory))
+}
+function newTask(task,fields={}){const t={id:nextId++,task,min:plus().minutes,used:0,...fields};items.push(t);return t}
+function notes(t){
+ page('Where was I?');say(t.task)
+ const n=field('Resume here',t.note,'area')
+ go('Save and pause',()=>{pause(t);t.note=n.value.trim();commit()})
+}
+function resumePage(){
+ page('Where was I?')
+ const n=field('Task')
+ go('Add task',()=>{if(n.value.trim()){const t=newTask(n.value.trim());commit(()=>notes(t))}})
+ if(current)go('Bookmark current task',()=>notes(current))
+ for(const x of queue().filter(x=>x.note))line(content,x.task+'\n'+x.note,button('Edit',()=>notes(x)),button('Resume',()=>{if(unavailable(x))return alert('This task is waiting. Check the Order Book.');pause(current);x.run=Date.now();commit()}))
+ if(!current&&!queue().some(x=>x.note))say('No paused tasks.')
+}
+function unavailable(x){return x.waiting||x.home||x.foldDue>Date.now()||future(x)||blocker(x)||holdReason(x)||pendingMorning(x)}
+function stuck(t){
+ page('I’m stuck')
+ if(!t){say('Choose a task to break down.');for(const x of queue())line(content,x.task,button('Choose',()=>stuck(x)));return}
+ say(t.task)
+ const n=field('Edit steps · one per line',t.parts?.join('\n')??t.action??'','area')
+ go('Use these steps',()=>{t.parts=lines(n);commit()})
+}
+function lines(n){return n.value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean)}
+function waitingPage(){
+ page('Waiting on')
+ const task=field('What are you waiting for?'),who=field('Person or organization')
+ go('Track',()=>{if(task.value.trim()&&who.value.trim()){newTask(task.value.trim(),{waiting:who.value.trim()});commit(waitingPage)}})
+ for(const x of queue().filter(t=>t.waiting))line(content,x.task+' · '+x.waiting,button('Release',()=>{x.waiting='';commit(waitingPage)}))
+}
+function trips(){
+ page('Leaving home')
+ checklist('leavingList',trips)
+ content.append(el('h3','Destinations'))
+ for(const t of plus().trips)line(content,t.name,button('Open',()=>trip(t)),button('Edit',()=>editTrip(t)))
+ listGroup(plus().trips,trips)
+ go('New destination',()=>editTrip())
+}
+function reviseList(old,list){
+ const remaining=(old?.checked||[]).map(i=>old.list[i])
+ const checked=[]
+ list.forEach((name,i)=>{
+  const at=remaining.indexOf(name)
+  if(at>=0){checked.push(i);remaining.splice(at,1)}
+ })
+ return {list,checked}
+}
+function checklist(key,back){
+ const value=plus()[key]||{list:[],checked:[]}
+ go('Edit checklist',()=>{
+  page(key==='leavingList'?'Leaving home checklist':'Returning home checklist')
+  const box=field('One item per line',value.list.join('\n'),'area')
+  box.rows=9
+  go('Save checklist',()=>{plus()[key]=reviseList(value,lines(box));commit(back)})
+  content.append(button('Cancel',back,'wide'))
+ })
+ value.list.forEach((name,i)=>{
+  const done=value.checked.includes(i)
+  line(content,name,button(done?'✓ Done':'Check',()=>{
+   value.checked=done?value.checked.filter(j=>j!==i):[...value.checked,i]
+   commit(back)
+  }))
+ })
+ listGroup(value.list,back,value)
+ if(value.checked.length)content.append(button('Reset checklist',()=>{value.checked=[];commit(back)},'wide'))
+}
+function editTrip(t){
+ page('Destination')
+ const dest=field('Destination',t?.name),list=field('Checklist · one per line',t?.list.join('\n'),'area')
+ go('Save',()=>{if(!dest.value.trim()||!lines(list).length)return
+ const v={name:dest.value.trim(),...reviseList(t,lines(list))}
+ if(t)Object.assign(t,v);else plus().trips.push(v)
+ commit(trips)})
+}
+function placeNotes(place){
+ for(const x of plus().messages||[])if(x.place===place){
+ line(content,x.name,button('Dismiss',()=>{plus().messages=plus().messages.filter(v=>v!==x);render();if(place==='home')homePage();else trip(plus().trips.find(t=>t.hid===place))}))
+ }
+}
+function trip(t){
+ page(t.name);placeNotes(t.hid)
+ go('Edit checklist',()=>editTrip(t))
+ const n=field('Item')
+ go('Add item',()=>{if(n.value.trim()){t.list.push(n.value.trim());commit(()=>trip(t))}})
+ t.list.forEach((s,i)=>line(content,s,button(t.checked.includes(i)?'✓ Done':'Check',()=>{t.checked=t.checked.includes(i)?t.checked.filter(n=>n!==i):[...t.checked,i];commit(()=>trip(t))})))
+ listGroup(t.list,()=>trip(t),t)
+ go('Reset checklist',()=>{t.checked=[];commit(()=>trip(t))})
+ content.append(button('Hold tasks until home',homePage,'wide'))
+}
+function homePage(){
+ page('Returning home');placeNotes('home')
+ checklist('returnList',homePage)
+ content.append(el('h3','Tasks'))
+ const n=field('Task')
+ go('Add task',()=>{if(n.value.trim()){newTask(n.value.trim());commit(homePage)}})
+ const held=queue().filter(x=>x.home)
+ if(held.length)go('I’m home · release '+held.length,()=>{held.forEach(x=>x.home=false);commit(homePage)})
+ for(const x of [...held,...queue().filter(x=>!x.home)])line(content,x.task,button(x.home?'Release':'Hold until home',()=>{x.home=!x.home;commit(homePage)}))
+}
+$('keepDump').onclick=()=>{const a=lines($('thoughts'));if(!a.length)return;plus().inbox.push(...a);$('thoughts').value='';$('dump').close();render('Saved to Inbox')}
+function inbox(){
+ page('Inbox')
+ if(!plus().inbox.length)say('Use Brain Dump → Save to Inbox to park thoughts here.')
+ plus().inbox.forEach((s,i)=>line(content,s,button('Make task',()=>{newTask(s,{quick:true});plus().inbox.splice(i,1);commit(inbox)}),button('Remove',()=>{plus().inbox.splice(i,1);commit(inbox)})))
+ listGroup(plus().inbox,inbox)
+}
+function minimum(){
+ page('Minimum mode')
+ const a=queue().filter(x=>x.essential&&!future(x))
+ if(!a.length)say('Mark essential tasks in Capture or Edit → More options.')
+ for(const x of a)line(content,x.task,button(unavailable(x)?'Waiting':'Done',()=>{if(!unavailable(x)){finishOne(x);minimum()}}))
+}
+function nextDate(date){return dateShift(date,1)}
+function tomorrow(){
+ const day=nextDate(routine.day)
+ page('Tomorrow');say(day)
+ const list=[...(routine.nextSteps||routine.steps),...schedule(day).steps,...(plus().eveningSteps||nightDefaults),...plus().repeat.filter(r=>occurs(r,day)).map(r=>r.name),...items.filter(t=>!t.done&&[t.available,t.due?.slice(0,10),t.reminder?.slice(0,10)].includes(day)).map(t=>t.task),...plus().appointments.filter(a=>a.at.startsWith(day)).map(a=>a.at.slice(11)+' · '+a.name)]
+ for(const s of list)line(content,s)
+}
+function lastTime(){
+ page('Last time');const search=field('Search completed tasks'),box=el('div');content.append(box)
+ search.oninput=()=>{box.replaceChildren();const seen=new Set()
+ for(const t of items.filter(x=>x.done).sort((a,b)=>b.done-a.done)){
+ const k=t.task.toLowerCase()
+ if(!seen.has(k)&&k.includes(search.value.toLowerCase())){seen.add(k);line(box,t.task+'\n'+stamp(t.done))}}
+ displayGroups(box,'last-time')
+ if(!seen.size)box.append(el('p','No matching completed tasks.'))}
+ search.oninput()
+}
+function shopping(){
+ page('Shopping list')
+ const n=field('Item'),where=field('Where purchased'),when=field('Needed by','','datetime-local')
+ go('Add item',()=>{if(n.value.trim()){newTask('Buy '+n.value.trim(),{quick:true,where:where.value.trim(),due:when.value});commit(shopping)}})
+ const groups=new Map()
+ for(const t of queue().filter(x=>category(x.task)==='Shopping')){
+ const name=t.task.replace(/^(buy|purchase|pick up)\s+/i,'').toLowerCase()
+ const k=JSON.stringify([name,t.where||'',t.due||''])
+ if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t)}
+ for(const g of groups.values()){
+ const name=g[0].task.replace(/^(buy|purchase|pick up)\s+/i,'').toLowerCase()
+ const places=[...new Set(g.map(t=>t.where).filter(Boolean))],dues=[...new Set(g.map(t=>t.due).filter(Boolean))]
+ const meta=[places.join(' · '),dues.map(d=>'Needed by '+stamp(d)).join(' · ')].filter(Boolean).join('\n')
+ line(content,name+(g.length>1?' × '+g.length:'')+(meta?'\n'+meta:''),button('Edit',()=>editShop(name,g)),button('Bought',()=>{if(g.some(unavailable))return alert('An item is waiting. Check the Order Book.');for(const t of g){pause(t);t.done=Date.now()}commit(shopping)}))._viewId=g.map(t=>t.id).sort().join(',')}
+}
+function editShop(k,g){
+ page('Shopping list')
+ say(k)
+ const where=field('Where purchased',g[0].where||''),when=field('Needed by',g[0].due||'','datetime-local')
+ go('Save',()=>{for(const t of g){t.where=where.value.trim();t.due=when.value}commit(shopping)})
+}
+function purpose(){
+ page('Why am I here?');const n=field('I came here to…',plus().purpose)
+ go('Pin to dashboard',()=>{plus().purpose=n.value.trim();commit()})
+}
+function morningRecorded(){
+ return plus().meds.log.some(x=>x.period==='Morning'&&dayKey(routine.time,new Date(x.at))===routine.day)
+}
+function doseZone(x){return x?.zone==='UK'||x?.zone==='CT'?x.zone:zone}
+function doseDay(x){return wall(x.at,doseZone(x)).slice(0,10)}
+function doseLabel(x){
+ const z=doseZone(x),d=wall(x.at,z),h=+d.slice(11,13)
+ return (h%12||12)+d.slice(13,16)+(h>=12?' PM ':' AM ')+z+(x.zone?'':' (converted)')
+}
+function medPage(){
+ page('Medication log')
+ const m=plus().meds
+ say(m.count===null?'Pill count not set':m.count+' pills remaining')
+ const b=go('Log '+m.next,()=>record(m.next,Date.now()));b.className+=' dose'
+ if(firstMorning()==='Log meds')content.append(button('Logged elsewhere · complete step',()=>{advanceMorning();desk.close()},'wide'))
+ say('Today · '+localDay()+' · Logging in '+zone)
+ for(const x of m.log.filter(x=>doseDay(x)===localDay()))line(content,x.period+' · '+doseLabel(x),button('Edit',()=>medEdit(x)))._viewId=x.hid||x.at
+ content.append(button('Add missed entry',()=>medEdit(),'wide'),button('New pill count',()=>{
+ page('New pill count')
+ const n=field('Current count','','number');n.min=0
+ go('Save count',()=>{if(n.value!==''&&n.checkValidity()&&Number.isSafeInteger(+n.value)&&+n.value>=0){m.count=+n.value;commit(medPage)}})
+ },'wide'))
+ if(m.log.length&&doseDay(m.log.at(-1))!==localDay())content.append(button('Edit last entry',()=>medEdit(m.log.at(-1)),'wide'))
+ say('Each new entry subtracts one. Editing a time or label leaves the count unchanged.')
+}
+function medEdit(x){
+ const m=plus().meds
+ page(x?'Edit entry':'Add missed entry')
+ const p=el('select');p.add(new Option('Morning','Morning'));p.add(new Option('Evening','Evening'));p.value=x?.period||m.next
+ content.append(p)
+ const z=el('select')
+ z.add(new Option('CT · Central','CT'));z.add(new Option('UK · British','UK'))
+ z.value=doseZone(x)
+ content.append(el('label','Time zone when taken'),z)
+ if(x&&!x.zone)say('Original zone unknown. Confirm the time and zone before saving.')
+ const original=wall(x?x.at:Date.now(),z.value).slice(0,16)
+ const n=field('Date and time',original,'datetime-local')
+ go(x?'Save correction':'Record entry',()=>{
+  const at=x&&z.value===doseZone(x)&&n.value===original?x.at:zoneParse(n.value,z.value)
+  if(!Number.isFinite(at)||at>Date.now()||wall(at,z.value).slice(0,16)!==n.value)return alert('Enter a valid past or current time in the selected zone.')
+  record(p.value,at,x,false,z.value)
+ })
+}
+function record(period,at,x,quick=false,z=zone){
+ const m=plus().meds
+ if(x)Object.assign(x,{period,at,zone:z})
+ else{
+ m.log.push({period,at,zone:z})
+ if(m.count!==null)m.count--
+ }
+ m.log.sort((a,b)=>a.at-b.at)
+ m.next=m.log.at(-1).period==='Morning'?'Evening':'Morning'
+ if(!x&&period==='Evening'&&nightPlan().next==='Log evening meds'&&eveningLogged()&&dayKey(routine.time,new Date(at))===dayKey(routine.time))nightDone('Log evening meds')
+ if(!x&&period==='Morning'&&dayKey(routine.time,new Date(at))===routine.day&&firstMorning()==='Log meds'){advanceMorning();if(!quick)medPage();return}
+ if(quick)render();else commit(medPage)
+}
+function occurs(r,d){return r.days.includes(new Date(d+'T12:00Z').getUTCDay())&&d>=r.start}
+function repeats(){
+ page('Recurring tasks')
+ const n=field('Task'),when=field('Start date',routine.day,'date')
+ const weekDays=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],days=[]
+ const grid=el('div',null,'toolGrid');content.append(grid)
+ weekDays.forEach((name,i)=>{const b=button(name,()=>{const pos=days.indexOf(i);if(pos<0)days.push(i);else days.splice(pos,1);b.className=days.includes(i)?'gold':''});grid.append(b)})
+ go('Save repeat',()=>{if(!days.length||!n.value.trim()||!when.value||when.value<routine.day)return alert('Choose a task, days and a start date today or later.')
+ plus().repeat.push({name:n.value.trim(),days,start:when.value});commit(repeats)})
+ plus().repeat.forEach((r,i)=>line(content,r.name+' · '+r.days.map(d=>weekDays[d]).join(', '),button('Stop',()=>{plus().repeat.splice(i,1);commit(repeats)})))
+ listGroup(plus().repeat,repeats)
+}
+function materialize(){
+ for(const r of plus().repeat){
+ let day=r.through?nextDate(r.through):r.start
+ while(day<=routine.day){
+ if(occurs(r,day))newTask(r.name,{repeatDay:day})
+ r.through=day;day=nextDate(day)
+ }
+ }
+}
+function appointments(){
+ page('Appointments')
+ const title=field('Appointment'),at=field('Start time','','datetime-local'),prep=field('Preparation minutes',0,'number'),travel=field('Travel minutes',0,'number')
+ go('Save appointment',()=>{
+ if(!title.value.trim()||!at.value||[prep,travel].some(n=>!n.value||+n.value<0||!Number.isInteger(+n.value)))return alert('Enter an appointment, time and minutes.')
+ plus().appointments.push({name:title.value.trim(),at:at.value,prep:+prep.value,travel:+travel.value});commit(appointments)})
+ plus().appointments.forEach((a,i)=>line(content,a.name+'\n'+stamp(a.at),button('Remove',()=>{plus().appointments.splice(i,1);commit(appointments)})))
+ listGroup(plus().appointments,appointments)
+}
+function events(){
+ const out=[]
+ for(const t of items.filter(x=>!x.done)){
+ for(const k of ['reminder','due'])if(t[k])out.push({t,at:zoneParse(t[k]),name:(k==='due'?'Due · ':'')+t.task,k})
+ }
+ for(const a of plus().appointments){
+ const at=zoneParse(a.at),leave=at-a.travel*60000
+ if(a.prep)out.push({t:a,at:leave-a.prep*60000,name:'Get ready · '+a.name,k:'prep'})
+ if(a.travel)out.push({t:a,at:leave,name:'Leave · '+a.name,k:'leave'})
+ out.push({t:a,at,name:a.name,k:'start'})
+ }
+ officeEvents(out)
+ return out.filter(e=>e.t['ack'+e.k]!==e.at).sort((a,b)=>a.at-b.at)
+}
+function upcoming(){
+ page('Upcoming commitments')
+ const a=events()
+ if(!a.length)say('No dated commitments.')
+ for(const e of a)line(content,e.name+'\n'+stamp(e.at))
+ go('Add appointment',appointments)
+}
+function settings(){
+ page('Settings');const mins=field('Default task minutes',plus().minutes,'number'),reset=field('Routine reset time',routine.time,'time')
+ go('Save settings',()=>{if(!reset.value||!Number.isInteger(+mins.value)||+mins.value<1||+mins.value>1440)return alert('Enter a reset time and 1–1440 minutes.')
+ plus().minutes=+mins.value;routine.time=reset.value;persistRoutine();commit()})
+ say('Reminders display inside COMMAND. Automatic backups include medication entries and pill count when enabled.')
+}
+function extras(){
+ const p=plus(),pin=$('pinned'),box=$('alerts')
+ pin.replaceChildren();box.replaceChildren();alarmAt=Infinity
+ if(p.purpose)line(pin,p.purpose,button('Clear',()=>{p.purpose='';render()}))
+ const a=events(),now=Date.now()
+ for(const e of a){
+ if(e.at>now){alarmAt=e.at;break}
+ if(e.k==='guard'){line(box,e.name,button('Continue',()=>{p.guard.at=Date.now()+p.guard.minutes*60000;render()}),button('Stop',()=>{delete p.guard;render()}));continue}
+ if(e.k==='intent'){line(box,e.name,button('Review',rescue));continue}
+ line(box,e.name+' · '+reminderTime(e.at),button('Dismiss',()=>{e.t['ack'+e.k]=e.at;render()}))
+ }
+ displayGroups(box,'alerts');displayGroups($('sequence'),'dashboard')
+ const help=$('assist');help.replaceChildren()
+ if(current){
+ const t=current
+ if(t.note)$('step').textContent='Resume · '+t.note
+ if(t.parts?.length){
+ $('step').textContent=t.parts[0]
+ help.append(button('Step done',()=>{t.parts.shift();render()},'gold'))
+ }
+ help.append(button('Bookmark',()=>notes(t)),button('I’m stuck',()=>stuck(t)))
+ }
+ if(firstMorning()==='Log meds')$('advance').textContent=morningRecorded()?'Already logged':'Open log'
+ else $('advance').textContent='Complete step'
+ drawDashboard();checkpoint()
+}
+
+function render(note,auto=false){
+automatic=auto
+refreshMorning()
+rollWeekly()
+materialize()
+drawMorning()
+drawWeekly()
+drawCycles()
+let open=queue(),waiting=open.filter(unavailable)
+waiting.forEach(pause)
+dailyRows=makeRows(open)
+const pick=dailyRows.find(r=>r.task?.run&&!r.wait)||dailyRows.find(r=>!r.wait)
+activeStep=pick&&(pick.i!==undefined||!pick.task)?pick:null
+let q=open,t=current=activeStep?null:pick?.task,finished=items.filter(x=>x.done).sort((a,b)=>b.done-a.done)
+$('statusLine').textContent=t?.origin&&!quiet?weeklyLabel(t):quiet?'Focus':t?.run?'● Executing':'Active position'
+$('titleText').textContent=t?.task||(waiting.length?'Tasks waiting':'Order book clear')
+$('step').textContent=t?(t.action||''):waiting.length?'Open the Order Book to review prerequisites.':'Capture a task to get your next action.'
+$('start').textContent=t?.run?'Pause':'Execute'
+$('done').disabled=$('start').disabled=!t
+if(activeStep){
+ $('statusLine').textContent=activeStep.kind
+ $('titleText').textContent=/meds/i.test(activeStep.name)?'Personal routine':activeStep.name
+ $('step').textContent='Complete here or in the Order Book.'
+ $('start').disabled=$('done').disabled=false
+ $('start').textContent='Order Book'
+}
+$('halt').textContent=quiet?'Return':'Halt'
+$('count').textContent=q.length+' open'
+$('ratio').textContent=finished.length+' / '+items.length
+$('bar').value=finished.length/(items.length||1)
+$('volume').textContent=q.reduce((n,x)=>n+x.min,0)+' min estimated across open tasks'
+for(let [name,rows] of [['historyList',finished]]){
+let box=$(name);box.replaceChildren()
+for(let x of rows){let row=document.createElement('article'),s=document.createElement('span'),e=document.createElement('em'),b=document.createElement('button')
+s.textContent=x.task;e.textContent=x.done?stamp(x.done):[x.waiting?'Waiting on '+x.waiting:'',x.home?'Until home':'',x.essential?'Essential':'',x.repeatDay||'',x.quick?category(x.task):'',future(x)?'On '+x.available:'',x.min+'m',x.high?'High':'Normal',x.due?'Due '+stamp(x.due):''].filter(Boolean).join(' · ')
+if(x.origin){
+ const label=document.createElement('em')
+ label.textContent=weeklyLabel(x)
+ label.style.color='var(--gold)'
+ s.append(label)
+}
+if(pendingMorning(x)){
+ let badge=document.createElement('em')
+ badge.textContent='Morning · Step '+(matchStep(x)+1)
+ badge.style.color='var(--gold)'
+ s.append(badge)
+}
+if(holdReason(x)){
+ const delay=document.createElement('em')
+ delay.textContent=holdReason(x)
+ delay.style.color='var(--gold)'
+ s.append(delay)
+}
+if(!x.done&&blocker(x)){
+ let lock=document.createElement('em')
+ lock.textContent='Waiting for · '+blocker(x).task
+ lock.style.color='var(--gold)'
+ s.append(lock)
+}
+s.append(e);b.textContent=x.done?'Undo':'Edit';b.onclick=()=>{if(x.done){
+ if(phase(x)==='move'){
+ const fold=sibling(x,'fold')
+ if(fold)delete fold.foldDue
+ }
+ delete x.recheck
+ delete x.checked
+ x.done=0
+ const k=matchStep(x)
+ if(k>=0&&morningDone(k)&&dayKey(routine.time,new Date(x.lastMorning||0))===routine.day){
+ const other=routine.steps.filter((_,i)=>i!==k&&morningDone(i))
+ routine.index=Math.min(k,routine.index);routine.checkedToday=other.slice(routine.index);persistRoutine()
+ }
+ render()}else openForm(x)};row.append(s)
+if(x.origin&&!x.done){
+ const actions=document.createElement('div'),done=document.createElement('button')
+ actions.style.cssText='display:grid;gap:4px;flex-shrink:0'
+ done.textContent='Done';done.className='gold'
+ done.disabled=!!unavailable(x)
+ done.onclick=()=>finishOne(x)
+ actions.append(done,b);row.append(actions)
+}else row.append(b)
+row._viewId=x.id;box.append(row)}}
+displayGroups($('historyList'),'execution-history')
+extras();$('step').hidden=!$('step').textContent;automatic=false;save(note);tick();window.backupChanged?.()}
+function tick(){if(eveningVisible!==nightOpen()){render(null,true);return}if(Date.now()>=Math.min(nextBell,alarmAt)){render(null,true);return}if(lastDay!==localDay()){lastDay=localDay();render(null,true);return}if(refreshMorning()){render(null,true);return}let t=current;drawClocks()
+let sec=t?Math.ceil((t.min*60000-t.used-(t.run?Date.now()-t.run:0))/1000):0
+$('timer').textContent=t?(sec<=0?'Time up':Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')):''}
+function openForm(x){edit=x;
+$('more').open=false;$('reminder').value=x?.reminder||'';$('waitingOn').value=x?.waiting||'';$('essential').checked=!!x?.essential;$('homeHold').checked=!!x?.home;
+$('heading').textContent=x?'Edit position':'Capture';$('remove').hidden=!x
+$('availLabel').hidden=!x?.quick;for(let k of ['task','action','due','available'])$(k).value=x?.[k]||''
+const select=$('wait')
+select.replaceChildren(new Option('None',''))
+for(const p of items){
+ if((!p.done||x?.wait===p.id)&&!dependsOn(p,x)){
+ select.add(new Option(p.task+(p.done?' (complete)':''),String(p.id)))
+ }
+}
+select.value=String(x?.wait||'')
+$('minutes').value=x?.min||plus().minutes;$('priority').selectedIndex=x?.high?1:0;$('modal').showModal()}
+$('add').onclick=()=>openForm()
+$('cancel').onclick=()=>$('modal').close()
+$('remove').onclick=()=>{const children=items.filter(t=>t.wait===edit.id)
+if(confirm(children.length?'Delete this task and remove it as a prerequisite for '+children.length+' task(s)?':'Delete this task?')){
+for(const t of children)t.wait=null
+items.splice(items.indexOf(edit),1);$('modal').close();render()}}
+$('entry').onsubmit=e=>{e.preventDefault();if(!$('task').value.trim())return
+let x=edit||{used:0,id:nextId++};Object.assign(x,{waiting:$('waitingOn').value.trim(),reminder:$('reminder').value,essential:$('essential').checked,home:$('homeHold').checked,available:$('available').value,wait:Number($('wait').value)||null,task:$('task').value.trim(),action:$('action').value.trim(),min:+$('minutes').value,high:!!$('priority').selectedIndex,due:$('due').value})
+if(!edit)items.push(x);$('modal').close();render()}
+$('start').onclick=()=>{if(activeStep)return $('quickBook').click();let t=current;if(t.run)pause(t);else t.run=Date.now();render()}
+$('done').onclick=()=>{if(activeStep)return finishRow(activeStep);let t=current;pause(t);t.done=Date.now();if(quiet)$('halt').click();else render()}
+$('balance').onclick=()=>{pause(current);delete plus().dayOrder;render('Rebalanced by deadline risk, priority, due date and duration.')}
+$('halt').onclick=()=>{quiet=!quiet;if(quiet)pause(current);document.body.classList.toggle('quiet',quiet);render()}
+window.addEventListener('pageshow',tick);window.addEventListener('focus',tick);render();setInterval(tick,1000)
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const endpoint='https://lzrrubpnakwrgcisrnnx.supabase.co'
+const publicKey='sb_publishable_0A2mEIL3Ne_67GZIECPYhg_OwAoVYnP'
+const linkKey=key+'-backup-link'
+let client,user,remote,enabled=false,busy=false,dirty=false,timerId,checked=false
+function snapshot(){return JSON.parse(JSON.stringify({version:1,items,routine,weekly}))}
+function valid(d){
+ if(d?.version!==1||!Array.isArray(d.items)||!Array.isArray(d.routine?.steps)||!d.weekly||typeof d.routine.time!=='string'||!/^\d{4}-\d\d-\d\d$/.test(d.weekly.through))return false
+ const map=new Map()
+ for(const x of d.items){
+  if(!x||!Number.isInteger(x.id)||map.has(x.id)||typeof x.task!=='string'||!(x.min>0))return false
+  map.set(x.id,x)
+ }
+ for(const x of d.items){
+  const seen=new Set()
+  for(let p=x;p;p=map.get(p.wait)){if(seen.has(p.id))return false;seen.add(p.id)}
+ }
+ return true
+}
+function statusStrip(){ $('adminStatus').textContent=$('cloudOpen').textContent+'   /   '+$('pushOpen').textContent }
+function showCloud(message){
+ $('cloudNote').textContent=message
+ $('cloudOpen').textContent='Cloud backup · '+(enabled?(dirty?'Pending':'On'):user?'Paused':'Sign in')
+ statusStrip();$('loginBox').hidden=!!user
+ $('accountBox').hidden=!user
+ $('identity').textContent=user?.email||''
+ $('remoteInfo').textContent=remote?'Cloud copy · '+remote.data.items.length+' tasks · '+stamp(remote.updated_at):''
+ $('restoreCopy').hidden=!remote||!checked
+ $('pushCopy').hidden=!checked
+ $('pushCopy').textContent=enabled?'Back up now':remote?'Replace cloud copy':'Enable automatic backup'
+ for(const b of $('cloudPanel').querySelectorAll('button:not(#closeCloud)'))b.disabled=busy
+}
+function queueBackup(){
+ if(!enabled)return
+ dirty=true
+ showCloud('Changes pending')
+ clearTimeout(timerId)
+ timerId=setTimeout(()=>runCloud(()=>sendCopy(false)),900)
+}
+async function runCloud(fn){
+ if(busy)return
+ busy=true;showCloud('Working…')
+ let message
+ try{message=await fn()}catch(e){
+ message=e.message||'Could not reach Supabase.'
+ if(enabled){dirty=true;message+=' Changes pending. Retry when online.'}
+ }finally{
+ busy=false
+ showCloud(message||'Ready')
+ }
+}
+function table(){return client.from('command_backups')}
+function remember(){
+ localStorage.setItem(linkKey,JSON.stringify({id:user.id,stamp:remote.updated_at}))
+ enabled=true
+}
+async function inspectCopy(){
+ enabled=false;checked=false;remote=null
+ const result=await table().select('data,updated_at').eq('user_id',user.id).maybeSingle()
+ if(result.error)throw result.error
+ if(result.data&&!valid(result.data.data))throw Error('Unrecognized backup. No data changed.')
+ remote=result.data;checked=true
+ const link=JSON.parse(localStorage.getItem(linkKey)||'null')
+ if(remote&&link?.id===user.id&&link.stamp===remote.updated_at&&storage){
+  enabled=true
+  const canonical=v=>JSON.stringify(v,(_,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.keys(x).sort().map(k=>[k,x[k]])):x)
+  if(canonical(snapshot())!==canonical(remote.data)){queueBackup();return 'Local changes pending.'}
+  dirty=false;return 'Automatic backup is on.'
+ }
+ return remote?'Automatic backup paused. Choose which copy to keep.':'Enable backup to save this browser’s tasks and routines.'
+}
+async function sendCopy(manual){
+ if(!manual&&!dirty)return enabled?'Backup is on.':'Backup paused.';if(!checked||!user||(!enabled&&!manual))return
+ if(!storage)throw Error('Device storage unavailable. Backup paused.')
+ if(manual&&!enabled&&!confirm(remote?'Replace the cloud copy with this browser’s data and enable automatic backup?':'Send tasks, history, medication records and routine progress to '+user.email+' and automatically back up future changes?'))return 'No changes made.'
+ const data=snapshot()
+ if(!valid(data))throw Error('Local data could not be verified.')
+ dirty=false
+ const stamp=new Date(Math.max(Date.now(),remote?zoneParse(remote.updated_at)+1:0)).toISOString()
+ const values={updated_at:stamp,data}
+ const query=remote?table().update(values).eq('user_id',user.id).eq('updated_at',remote.updated_at):table().insert({...values,user_id:user.id})
+ const result=await query.select('updated_at').maybeSingle()
+ if(result.error?.code==='23505'||(!result.error&&!result.data)){
+  enabled=false;checked=false
+  throw Error('Cloud copy changed. Tap Check cloud before continuing.')
+ }
+ if(result.error)throw result.error
+ remote={data,updated_at:result.data.updated_at}
+ remember()
+ if(dirty){queueBackup();return 'New changes pending.'}
+ return 'Backup saved. Automatic backup is on.'
+}
+function restore(){
+ if(!checked||!remote||!storage||!valid(remote.data))return 'Cannot restore this copy.'
+ if(!confirm('Replace tasks and routines on this device with the displayed cloud copy? Unsaved changes and local undo history will be lost. Automatic backup will turn on.'))return 'Restore canceled.'
+ const d=remote.data,keys=[key,routineKey,weeklyKey,linkKey],old=keys.map(k=>localStorage.getItem(k))
+ try{
+  ;[d.items,d.routine,d.weekly].forEach((value,i)=>localStorage.setItem(keys[i],JSON.stringify(value)))
+  remember()
+ }catch(e){keys.forEach((k,i)=>old[i]===null?localStorage.removeItem(k):localStorage.setItem(k,old[i]));throw e}
+ localStorage.removeItem(journalKey)
+ location.reload()
+}
+$('cloudOpen').onclick=()=> $('cloudPanel').showModal()
+$('closeCloud').onclick=()=> $('cloudPanel').close()
+$('pushCopy').onclick=()=>runCloud(()=>sendCopy(true))
+$('restoreCopy').onclick=()=>runCloud(restore)
+$('checkCopy').onclick=()=>runCloud(inspectCopy)
+$('logout').onclick=()=>runCloud(async()=>{
+ if(phoneConfig())await stopPhone()
+ enabled=false;checked=false;dirty=false;clearTimeout(timerId)
+ localStorage.removeItem(linkKey)
+ const {error}=await client.auth.signOut({scope:'local'})
+ if(error)throw error
+ remote=null;user=null
+ return 'Signed out.'
+})
+window.addEventListener('online',()=>{if(enabled&&dirty)queueBackup()})
+window.addEventListener('storage',e=>{if(e.key===linkKey&&!busy)location.reload()})
+const returnURL='https://kitkemble-hub.github.io/COMMAND/'
+$('mailForm').onsubmit=e=>{
+ e.preventDefault()
+ return runCloud(async()=>{
+ const email=$('mail').value.trim()
+ const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:returnURL}})
+ if(error)throw error
+ return 'Check your email. Open the newest link in this browser on this device.'
+ })
+}
+async function initCloud(){
+ const params=new URLSearchParams(location.search)
+ const code=params.get('code')
+ const failed=params.has('error')||new URLSearchParams(location.hash.slice(1)).has('error')
+ if((code||failed)&&!$('cloudPanel').open)$('cloudPanel').showModal()
+ if(!window.supabase){showCloud('Cloud connection unavailable. Reload when online.');$('loginBox').hidden=true;return}
+ client=window.supabase.createClient(endpoint,publicKey,{auth:{storageKey:'command-supabase-auth',flowType:'pkce',detectSessionInUrl:false,persistSession:true,autoRefreshToken:true}})
+ await runCloud(async()=>{
+ if(code||failed)history.replaceState(null,'',location.pathname)
+ if(failed)throw Error('The link is invalid or expired. Request a new one.')
+ const {data,error}=code?await client.auth.exchangeCodeForSession(code):await client.auth.getSession()
+ if(code&&(error||!data?.session))throw Error('Sign-in failed. Request a fresh link and open it in the same browser on this device.')
+ if(error)throw error
+ if(!data.session)return 'Sign in to back up or restore COMMAND.'
+ user=data.session.user
+ return inspectCopy()
+ })
+ client.auth.onAuthStateChange((event,session)=>{
+ if(event==='SIGNED_IN'&&session?.user.id!==user?.id)location.reload()
+ if(event==='SIGNED_OUT'&&user){enabled=false;checked=false;user=null;remote=null;clearTimeout(timerId);showCloud('Signed out. Tasks remain on this device.')}
+ })
+}
+
+const phoneKey=key+'-phone-v1'
+let phoneBusy=false,phoneAgain=false,phoneLast='',phoneTimer
+const phoneTable=()=>client.from('command_notifications')
+function phoneConfig(){
+ try{const config=JSON.parse(localStorage.getItem(phoneKey));return user&&config?.uid===user.id?config:null}catch{return null}
+}
+function statusPhone(text){
+ const on=!!phoneConfig()
+ $('phoneStatus').textContent=text
+ $('pushOpen').textContent='Phone reminders · '+(!on?'Off':text.startsWith('Scheduled')?'Scheduled':text.startsWith('Test queued')?'Test queued':phoneBusy?'Saving':'Check')
+ statusStrip();$('enablePhone').hidden=on
+ $('testPhone').hidden=$('disablePhone').hidden=!on
+ for(const id of ['enablePhone','testPhone','disablePhone'])$(id).disabled=phoneBusy
+}
+function phonePlan(now=Date.now()){
+ const rows=[]
+ function add(id,time,message){
+  if(Number.isFinite(time))rows.push({id,at:time,message})
+ }
+ for(const e of events()){
+  if(e.t.home||e.t.waiting)continue
+  add((e.t.id||e.t.hid)+'-'+e.k,e.at,({prep:'Time to get ready.',leave:'Time to leave.',start:'Your appointment is starting.',due:'A task is due.',message:'A note from Future Me is ready.',intent:'Time to return to your intention.',guard:'Time for a focus check.',reminder:'You have a task reminder.'})[e.k])
+ }
+ for(const m of items.filter(x=>phase(x)==='move')){
+  const wash=sibling(m,'wash'),fold=sibling(m,'fold')
+  const load=originalStep(m)==='Move towels'?'towels':'laundry'
+  if(!m.done&&wash?.done)add('wash'+m.id,wash.done+4200000,'Move '+load+' to the dryer.')
+  if(m.done&&!m.checked&&!fold?.done)add('dryer'+m.id,m.recheck||m.done+3600000,'Check the dryer for '+load+'.')
+  if(m.done&&m.checked&&fold&&!fold.done)add('fold'+fold.id,fold.foldDue||m.checked,'Time to fold '+load+'.')
+ }
+ return rows.sort((a,b)=>a.at-b.at)
+}
+function keyBytes(s){
+ const b=atob(s.replace(/-/g,'+').replace(/_/g,'/').padEnd(Math.ceil(s.length/4)*4,'='))
+ return Uint8Array.from(b,c=>c.charCodeAt(0))
+}
+async function preparePhone(create){
+ if(!user)throw Error('Sign in through Cloud backup first.')
+ if(!('serviceWorker' in navigator)||!window.PushManager||!window.Notification)throw Error('Open COMMAND in Chrome on Android.')
+ if(create&&await Notification.requestPermission()!=='granted')throw Error('Allow notifications in Chrome site settings, then retry.')
+ if(Notification.permission!=='granted')throw Error('Phone notifications are blocked in Chrome.')
+ await navigator.serviceWorker.register('./sw.js',{scope:'./'})
+ const registration=await navigator.serviceWorker.ready
+ let sub=await registration.pushManager.getSubscription()
+ if(!sub&&create){
+  const {data,error}=await client.rpc('command_push_key')
+  if(error||!data)throw Error('Could not read the public notification key.')
+  sub=await registration.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:keyBytes(data)})
+ }
+ if(!sub)throw Error('Subscription expired. Turn off phone reminders and enable again.')
+ if(new URL(sub.endpoint).origin!=='https://fcm.googleapis.com')throw Error('This setup requires Chrome with Google push delivery.')
+ if(create&&!phoneConfig())localStorage.setItem(phoneKey,JSON.stringify({uid:user.id,device:crypto.randomUUID()}))
+ return sub
+}
+async function dropPhone(config){
+ const {error}=await phoneTable().delete().eq('user_id',config.uid).eq('subscription->>device',config.device)
+ if(error)throw Error('Could not clear the phone schedule. Retry when online.')
+}
+async function stopPhone(){
+ const c=phoneConfig()
+ if(!c)return
+ const reg=await navigator.serviceWorker.getRegistration('./')
+ const sub=await reg?.pushManager.getSubscription()
+ if(sub)await sub.unsubscribe()
+ await dropPhone(c)
+ localStorage.removeItem(phoneKey)
+ phoneLast=''
+}
+async function reconcile(sub,test){
+ const c=phoneConfig()
+ if(!c)throw Error('Please sign in and enable this phone.')
+ const plan=phonePlan(),now=Date.now()
+ const {data,error}=await phoneTable().select('id,due_at,claimed_at,event:subscription->>event').eq('user_id',c.uid).eq('subscription->>device',c.device)
+ if(error)throw Error('Cannot read the notification queue. Check the connection.')
+ const planned=new Map(plan.map(r=>[r.id+'@'+r.at,r]))
+ const remove=[]
+ for(const r of data){
+  if(zoneParse(r.due_at)<now-86400000){remove.push(r.id);continue}
+  if(r.event==='test')continue
+  if(!planned.delete(r.event)&&!r.claimed_at)remove.push(r.id)
+ }
+ if(remove.length){
+  const deleted=await phoneTable().delete().eq('user_id',c.uid).in('id',remove)
+  if(deleted.error)throw Error('Could not update old reminders.')
+ }
+ const entries=[...planned].filter(([,r])=>r.at>now)
+ if(test)entries.push(['test',{at:now+15000,message:'Test received. COMMAND phone reminders are connected.'}])
+ if(entries.length){
+  const {error}=await phoneTable().insert(entries.map(([event,r])=>({user_id:c.uid,subscription:{...sub.toJSON(),device:c.device,event},message:r.message,due_at:new Date(r.at).toISOString()})))
+  if(error)throw Error('Could not save the reminder schedule. Retry when online.')
+ }
+ phoneLast=JSON.stringify(plan)
+ return test?'Test queued. Close COMMAND and allow up to two minutes for the notification.':'Scheduled · '+plan.filter(r=>r.at>now).length+' upcoming on this phone.'
+}
+async function syncPhone(action='sync'){
+ if(phoneBusy){phoneAgain=true;return}
+ if(action==='sync'&&!phoneConfig())return
+ phoneBusy=true
+ statusPhone('Saving…')
+ let result
+ try{
+ if(action==='off'){await stopPhone();result='Off on this phone.'}
+ else{
+ const sub=await preparePhone(action==='enable')
+ const run=()=>reconcile(sub,action==='test')
+ result=navigator.locks?await navigator.locks.request('command-push',run):await run()
+ }
+ }catch(e){phoneLast='';result=e.message||'Unable to schedule reminders.'}
+ finally{phoneBusy=false;statusPhone(result);if(phoneAgain){phoneAgain=false;schedulePhone()}}
+}
+function schedulePhone(){
+ if(!phoneConfig()||phoneLast===JSON.stringify(phonePlan()))return
+ clearTimeout(phoneTimer)
+ $('pushOpen').textContent='Phone reminders · Saving'
+ phoneTimer=setTimeout(()=>syncPhone(),150)
+}
+$('pushOpen').onclick=()=>{
+ if(!phoneConfig())statusPhone(user?'Enable reminders to request Android permission.':'Sign in through Cloud backup first.')
+ $('phone').showModal()
+}
+$('phoneClose').onclick=()=>$('phone').close()
+$('enablePhone').onclick=()=>syncPhone('enable')
+$('disablePhone').onclick=()=>syncPhone('off')
+$('testPhone').onclick=()=>syncPhone('test')
+window.addEventListener('online',()=>syncPhone())
+window.addEventListener('DOMContentLoaded',async()=>{await initCloud();if(phoneConfig())syncPhone();else statusPhone('Phone reminders are off.')})
+
+window.backupChanged=()=>{queueBackup();schedulePhone()}
+</script></html>
